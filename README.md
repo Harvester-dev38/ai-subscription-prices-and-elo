@@ -1,9 +1,9 @@
 # AI Subscription Prices, Verified Perks & LLM Elo-per-Dollar Radar (2026)
 
-> **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 490 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
+> **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 491 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
 
 **Language**: **English** | [简体中文 (中文完整版)](README.zh-CN.md)  
-**Last Auto-Audit (UTC)**: `2026-12-26T01:27:01Z` (`2026-12-26`) · **Live FX**: `1 USD = 6.6886 CNY`
+**Last Auto-Audit (UTC)**: `2026-12-26T11:35:47Z` (`2026-12-26`) · **Live FX**: `1 USD = 6.6886 CNY`
 
 ### Interactive Web Tools (Free, No Login Required)
 
