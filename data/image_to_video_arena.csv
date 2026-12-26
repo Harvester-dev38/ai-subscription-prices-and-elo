@@ -1,0 +1,31 @@
+﻿rank,model,org,country,license,elo_score,ci_half,votes
+1,Muse Video 2,Meta,US,Proprietary,1584,13,5746
+2,Dreamina Seedance 2.6 (720p),ByteDance,CN,Proprietary,1571,19,2205
+3,Gemini Omni 1.2 Flash,Google,US,Proprietary,1511,8,144345
+4,MiniMax H3,MiniMax,CN,minimax-h3-community-license-agreement,1498,8,179080
+5,kling-4.0-20261103,Kuaishou Kling,CN,Proprietary,1498,20,1372
+6,Dreamina Seedance 2.5 (720p),ByteDance,CN,Proprietary,1497,10,62577
+7,Gemini Omni 1.1 Flash,Google,US,Proprietary,1489,11,3714
+8,Wan 3.0,Alibaba Qwen,CN,Proprietary,1484,10,3430
+9,Dreamina Seedance 2.0 (720p),ByteDance,CN,Proprietary,1483,8,163621
+10,SkyReels V4,Skyreel,INTL,Proprietary,1478,16,1533
+11,Gemini Omni Flash,Google,US,Proprietary,1470,7,178100
+12,HiDream-O1-Video-1.0,Hidream,INTL,Proprietary,1457,9,29555
+13,FLUX 3 Video (20260811),Black Forest Labs,DE,Proprietary,1457,6,123018
+14,Grok Imagine Video 1.5 (720p),xAI,US,Proprietary,1451,6,248620
+15,HappyHorse 1.0,Aorizon,INTL,Proprietary,1444,10,73162
+16,Wan 2.7,Alibaba Qwen,CN,Proprietary,1430,6,116528
+17,Grok Imagine Video (720p),xAI,US,Proprietary,1406,4,700451
+18,Veo 3.1 (Audio),Google,US,Proprietary,1399,10,25235
+19,"Veo 3.1 (Audio, 1080p)",Google,US,Proprietary,1389,8,54649
+20,Veo 3.1 Fast (Audio),Google,US,Proprietary,1386,9,102424
+21,Grok Imagine Video (480p),xAI,US,Proprietary,1386,8,19789
+22,"Veo 3.1 Fast (Audio, 1080p)",Google,US,Proprietary,1373,9,55939
+23,Vidu Q3 Pro,ShengShu Vidu,CN,Proprietary,1363,8,38435
+24,Kling 3.0 Pro,Kuaishou Kling,CN,Proprietary,1352,6,303324
+25,Veo 3 (Audio),Google,US,Proprietary,1332,12,32392
+26,Veo 3 Fast (Audio),Google,US,Proprietary,1328,10,41228
+27,Wan 2.5 Preview,Alibaba Qwen,CN,Proprietary,1322,10,17035
+28,Wan 2.6,Alibaba Qwen,CN,Proprietary,1310,6,141640
+29,Seedance 1.5 Pro,ByteDance,CN,Proprietary,1307,8,252609
+30,PixVerse V5.6,PixVerse,CN,Proprietary,1298,8,130245

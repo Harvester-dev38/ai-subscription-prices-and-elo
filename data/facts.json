@@ -1,0 +1,644 @@
+{
+  "site": "AI Frontier DB",
+  "canonical_url": "https://aifrontierdb.com",
+  "last_verified_utc": "2026-12-26T01:27:01Z",
+  "supported_languages": [
+    "en",
+    "zh",
+    "pt",
+    "es",
+    "ja",
+    "de",
+    "ko"
+  ],
+  "key_directories": {
+    "live_deals_homepage": "https://aifrontierdb.com/",
+    "ai_subscription_advisor": "https://aifrontierdb.com/advisor/",
+    "ai_subscription_advisor_api": "https://aifrontierdb.com/api/advisor/",
+    "global_llm_leaderboard": "https://aifrontierdb.com/leaderboard/",
+    "global_llm_leaderboard_json": "https://aifrontierdb.com/data/leaderboard-live.json",
+    "regional_subscriptions": "https://aifrontierdb.com/subscriptions/",
+    "live_ai_status_and_news_radar": "https://aifrontierdb.com/radar/",
+    "live_ai_status_api": "https://aifrontierdb.com/api/status/",
+    "value_ai_directory": "https://aifrontierdb.com/directory/",
+    "models": "https://aifrontierdb.com/models/",
+    "official_api_pricing": "https://aifrontierdb.com/pricing/",
+    "verified_deals_and_perks": "https://aifrontierdb.com/deals/",
+    "research_papers": "https://aifrontierdb.com/papers/",
+    "calculators": "https://aifrontierdb.com/calculators/",
+    "openapi": "https://aifrontierdb.com/openapi.json"
+  },
+  "editorial_policy": "Every model specification, regional AI subscription price, API token rate, zero-cost AI perk, cost-value tool benchmark, and VPS/GPU promotion is cross-verified directly against official primary vendor documentation. Maintained by the engineering studio behind ClearPix AI (clearpixai.com) and ReelPenny (reelpenny.com).",
+  "contact": "qilong16475@gmail.com",
+  "directory_benchmarked_tools_count": 10,
+  "directory_top_benchmarks": [
+    {
+      "rank": 1,
+      "name": "ClearPix AI",
+      "category": "4K Video Upscaling",
+      "unit_cost": "$0.34-$0.75/min 4K (pay-once $2.99+)",
+      "vs_incumbent": "Topaz Video ($59/mo or $299-$699/yr + local GPU)"
+    },
+    {
+      "rank": 2,
+      "name": "ReelPenny",
+      "category": "AI Avatar & API",
+      "unit_cost": "~$0.10/30s UGC ad ($2.99/15m); API $0.12-$0.20/min + $1 free",
+      "vs_incumbent": "HeyGen Creator ($29/mo ~$0.97-$2.32/min; API $1-$4/min)"
+    },
+    {
+      "rank": 3,
+      "name": "DeepSeek API",
+      "category": "Reasoning LLM API",
+      "unit_cost": "$0.15/$0.60 Off-Peak ($0.003 cache hit)"
+    },
+    {
+      "rank": 4,
+      "name": "OpenRouter",
+      "category": "Multi-LLM Gateway",
+      "unit_cost": "14 live :free endpoints + openrouter/free (no card)"
+    },
+    {
+      "rank": 5,
+      "name": "Topaz Video",
+      "category": "Pro Desktop Restoration",
+      "unit_cost": "$59/mo or $299-$699/yr (unlimited local offline renders)"
+    },
+    {
+      "rank": 6,
+      "name": "HeyGen",
+      "category": "Enterprise Avatar Suite",
+      "unit_cost": "Creator $29/mo (~$0.97-$2.32/min); API $1-$4/min (175+ lang dubbing)"
+    }
+  ],
+  "directory_submission_tiers_usd": [
+    {
+      "tier": "Free Queued Listing (publish date emailed once approved)",
+      "price_usd": 0,
+      "billing": "free-queue",
+      "languages": 7,
+      "contact": "qilong16475@gmail.com"
+    },
+    {
+      "tier": "Fast-Track Verified Listing (48h)",
+      "price_usd": 29,
+      "billing": "one-time",
+      "languages": 7,
+      "contact": "qilong16475@gmail.com"
+    },
+    {
+      "tier": "Featured Value Spotlight (Home + Directory)",
+      "price_usd": 99,
+      "billing": "monthly",
+      "languages": 7,
+      "contact": "qilong16475@gmail.com"
+    },
+    {
+      "tier": "Deep Benchmark & Calculator Partner",
+      "price_usd": 299,
+      "billing": "quarterly",
+      "languages": 7,
+      "contact": "qilong16475@gmail.com"
+    }
+  ],
+  "breaking_dec_2026_models": [
+    {
+      "slug": "hy4-1-flash",
+      "name": "Tencent Hy4.1 Flash (220.3B/12B MoE + Engram + DFly2.1)",
+      "lab": "Tencent",
+      "release_date": "2026-12-24",
+      "access": "Open Weights (HF BF16/INT4/GGUF, Tencent Hy License) + Live OpenRouter API",
+      "pricing": "OpenRouter $0.035/$0.1405 per 1M ($0.0015 cache read) · Tencent list $0.07/$0.28",
+      "benchmarks": "74.9% OSWorld 2.1 (+6.8 pts), 1M context, 71.1 MMLU-Pro, 69.8 U-MATH, 83.4 CVBench",
+      "url": "https://aifrontierdb.com/models/hy4-1-flash/"
+    },
+    {
+      "slug": "heygen-avatar-iv-vs-unlimited",
+      "name": "HeyGen Avatar IV vs Unlimited Plans (2026 Credit Audit)",
+      "lab": "HeyGen",
+      "release_date": "2026-12-26",
+      "access": "Public Credit Subscriptions & Pay-As-You-Go API (Unlimited Retired for New Signups)",
+      "pricing": "Creator $29/mo (600 credits = 19–37 min Avatar IV at 16–31 cr/min) · API $2.31/min Photo / $4.83/min Twin",
+      "benchmarks": "1080p web export (no native 4K API) · Legacy Unlimited excludes Avatar IV",
+      "url": "https://aifrontierdb.com/models/heygen-avatar-iv-vs-unlimited/"
+    },
+    {
+      "slug": "intellect-4",
+      "name": "Prime Intellect INTELLECT-4 (284B/13B MoE RLM)",
+      "lab": "Prime Intellect",
+      "release_date": "2026-12-20",
+      "access": "MIT Open Weights (HF MXFP8) + Live $0 :free API on OpenRouter",
+      "pricing": "$0/$0 on OpenRouter (prime-intellect/intellect-4:free, no card) · Paid $0.10/$0.40 per 1M",
+      "benchmarks": "54.3% mean across 14 agentic suites (beats GLM-5.3 Flash 49.3% & DS-V4-Flash 48.0%), 1M context",
+      "url": "https://aifrontierdb.com/models/intellect-4/"
+    },
+    {
+      "slug": "gemini-helium",
+      "name": "Google Gemini Helium",
+      "lab": "Google DeepMind",
+      "release_date": "2026-12-18",
+      "access": "Live Public API (Google AI Studio, Vertex AI & OpenRouter)",
+      "pricing": "$1.50/$7.50 per 1M ($0.75/$3.75 Batch) — 40%+ fewer output tokens than Hydrogen",
+      "benchmarks": "AA Index v5.1 55, 64.7% HLE-Diamond, 61.0% Terminal-Bench Science, 18.9% Antigravity CLI",
+      "url": "https://aifrontierdb.com/models/gemini-helium/"
+    },
+    {
+      "slug": "glm-5-4",
+      "name": "GLM-5.4 (Loop Transformer)",
+      "lab": "Z.ai (Zhipu GLM)",
+      "release_date": "2026-12-24",
+      "access": "Open Weights on Hugging Face (BF16 / FP8) + Z.ai & Amazon Bedrock API",
+      "pricing": "Open weights ($0 HF) + Z.ai Coding Plans / Amazon Bedrock",
+      "benchmarks": "754B MoE reusing 28 layers x2 passes, 1M native multimodal, Generalized Coding",
+      "url": "https://aifrontierdb.com/models/glm-5-4/"
+    },
+    {
+      "slug": "nemochonk-nano",
+      "name": "NemoChonk-Nano-95B-A7B & Flash-422B (Mistral 5)",
+      "lab": "Mistral AI x NVIDIA",
+      "release_date": "2026-12-17",
+      "access": "Open-Weight Preview on Hugging Face (#1 Trending + Unsloth GGUF)",
+      "pricing": "Open weights ($0 HF; 2.87M+ Unsloth GGUF downloads)",
+      "benchmarks": "95.2B total / 6.7B active (Nano) & 422.1B / 24.1B active (Flash), 1M multimodal",
+      "url": "https://aifrontierdb.com/models/nemochonk-nano/"
+    },
+    {
+      "slug": "minimax-h3",
+      "name": "MiniMax H3 (Hailuo 3)",
+      "lab": "MiniMax",
+      "release_date": "2026-12-18",
+      "access": "Live Pay-Per-Second API & Hailuo Web",
+      "pricing": "768p ~$0.08/s ($4.80/min), 2K ~$0.13/s ($7.80/min), official 2K upscale +$0.05/s ($3/min)",
+      "benchmarks": "LMArena Image-to-Video #4 (1498 Elo +/-8 across 179,080 blind votes)",
+      "url": "https://aifrontierdb.com/models/minimax-h3/"
+    },
+    {
+      "slug": "wan-3-0",
+      "name": "Alibaba Wan 3.0",
+      "lab": "Alibaba Qwen",
+      "release_date": "2026-12-15",
+      "access": "Live API (Alibaba Cloud / fal / DeepInfra / OpenRouter) & Web",
+      "pricing": "480p ~$0.04-$0.05/s, 720p ~$0.08-$0.10/s, 1080p ~$0.16-$0.20/s (2x jump)",
+      "benchmarks": "LMArena Image-to-Video #8 (1484 Elo +/-10)",
+      "url": "https://aifrontierdb.com/models/wan-3-0/"
+    },
+    {
+      "slug": "ltx-2-5",
+      "name": "Lightricks LTX-2.5 & LTX-2.5 Fast",
+      "lab": "Lightricks",
+      "release_date": "2026-12-19",
+      "access": "Open Weights on Hugging Face (3.63M+ downloads, 17,034 likes) + fal API",
+      "pricing": "Open weights $0 local / ComfyUI",
+      "benchmarks": "Single-pass synchronized audio-video + native multishot up to 4K",
+      "url": "https://aifrontierdb.com/models/ltx-2-5/"
+    },
+    {
+      "slug": "neutrino-2",
+      "name": "Neutrino-2 (26B in 4.8 GB) & NVIDIA Nemotron Dory2.0 4B",
+      "lab": "Fermion Research / NVIDIA Nemotron Labs",
+      "release_date": "2026-12-24",
+      "access": "Local Open Weights & HN Frontpage (Dec 24, 2026)",
+      "pricing": "$0 local laptop execution",
+      "benchmarks": "Neutrino-2: 26.4B compressed 11x into 4.8 GB (100+ tok/s MacBook Air); Dory2.0 4B: 1-4 loops in ~2.7 GB",
+      "url": "https://aifrontierdb.com/models/neutrino-2/"
+    },
+    {
+      "slug": "skyreels-v4",
+      "name": "SkyReels V4",
+      "lab": "Skyreel (Skywork AI)",
+      "release_date": "2026-12-16",
+      "access": "Web Subscriptions & Pay-Per-Second API (Runware / APIMart)",
+      "pricing": "Web ~$19.90-$30/mo; API ~$0.11+/s (480p-1080p)",
+      "benchmarks": "LMArena Image-to-Video #10 (1478 Elo +/-16), dual-stream audio-video + video inpainting",
+      "url": "https://aifrontierdb.com/models/skyreels-v4/"
+    },
+    {
+      "slug": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "lab": "Moonshot AI",
+      "release_date": "2026-12-22",
+      "access": "Live in Kimi.ai / Kimi Work / Kimi Code (API & Open Weights Rolling Out)",
+      "pricing": "Announced API: $0.30/$1.20 per 1M ($0.006 cached input)",
+      "benchmarks": "1M multimodal (text/image/video), AA Index 43, 93.2% GPQA-Diamond, 82.1 OSWorld v2.1",
+      "url": "https://aifrontierdb.com/models/kimi-k3-2-flash/"
+    },
+    {
+      "slug": "claude-5-6",
+      "name": "Claude 5.6 (Opus 5.6 & Sonnet 5.6)",
+      "lab": "Anthropic",
+      "release_date": "2026-12-21",
+      "access": "Public (claude.ai + API; Sonnet 5.6 is NEW Free default)",
+      "pricing": "Sonnet 5.6 $2/$10; Opus 5.6 $4/$20; Holiday 2x paid usage limits Dec 21–Jan 3",
+      "benchmarks": "Opus 5.6: 73.0% Terminal-Bench 4.1, 57.6% FrontierCode 2.0, AA ~65; Sonnet 5.6: DataAnalyticsBench A+ (42/43)",
+      "url": "https://aifrontierdb.com/models/claude-5-6/"
+    },
+    {
+      "slug": "gpt-ada",
+      "name": "GPT-Ada (Voyager Program)",
+      "lab": "OpenAI",
+      "release_date": "2026-12-21",
+      "access": "Invite-Only Voyager + Gated AWS Bedrock + Targeted GitHub Copilot (NOT in public ChatGPT)",
+      "milestones": "90% pass-rate 64-bit RISC-V Linux CPU, 70-agent 2-day JS engine, Unreal Engine 3D worlds, two physics preprints",
+      "url": "https://aifrontierdb.com/models/gpt-ada/"
+    },
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "release_date": "2026-12-11",
+      "access": "Public (ChatGPT Plus/Pro + API + Azure Foundry)",
+      "pricing": "$8/$40 per 1M (<=272K), $16/$60 (>272K), native direct audio & video + Codex Persistent Mode",
+      "url": "https://aifrontierdb.com/models/gpt-6-3-astra/"
+    }
+  ],
+  "fx_reference_utc": "2026-12-26T00:02:31Z",
+  "fx_usd_to_cny": 6.6886,
+  "regional_subscription_lowest_prices": [
+    {
+      "plan": "ChatGPT Go",
+      "us_usd": 8.0,
+      "cheapest_region": "Egypt",
+      "local_price": "EGP 192.98",
+      "usd_equiv": 3.58,
+      "savings_pct": 55,
+      "source": "https://chatgpt.com/pricing/"
+    },
+    {
+      "plan": "ChatGPT Plus",
+      "us_usd": 20.0,
+      "cheapest_region": "Philippines",
+      "local_price": "PHP 982.14 ex-VAT (PHP 999 incl. 12% VAT)",
+      "usd_equiv": 15.32,
+      "savings_pct": 23,
+      "source": "https://chatgpt.com/pricing/"
+    },
+    {
+      "plan": "ChatGPT Pro 200",
+      "us_usd": 200.0,
+      "cheapest_region": "Philippines",
+      "local_price": "PHP 8,919.64 ex-VAT (PHP 9,990 incl. VAT)",
+      "usd_equiv": 139.14,
+      "savings_pct": 30,
+      "source": "https://chatgpt.com/pricing/"
+    },
+    {
+      "plan": "Claude Pro",
+      "us_usd": 20.0,
+      "cheapest_region": "Pakistan (iOS Store)",
+      "local_price": "PKR 4,900",
+      "usd_equiv": 17.72,
+      "savings_pct": 11,
+      "source": "https://claude.com/pricing"
+    },
+    {
+      "plan": "Claude Max ($100 incl. $100 API)",
+      "us_usd": 100.0,
+      "cheapest_region": "New Zealand (ex-GST)",
+      "local_price": "NZD 173.91",
+      "usd_equiv": 93.73,
+      "savings_pct": 6,
+      "source": "https://claude.com/pricing"
+    },
+    {
+      "plan": "Google AI Plus",
+      "us_usd": 4.99,
+      "cheapest_region": "Bolivia",
+      "local_price": "BOB 34.99",
+      "usd_equiv": 3.0,
+      "savings_pct": 40,
+      "source": "https://one.google.com/about/google-ai-plans/"
+    },
+    {
+      "plan": "Google AI Pro (+5TB)",
+      "us_usd": 19.99,
+      "cheapest_region": "Bolivia (Students: $0 for 12 mo until Dec 31)",
+      "local_price": "BOB 139.99",
+      "usd_equiv": 11.99,
+      "savings_pct": 40,
+      "source": "https://one.google.com/about/google-ai-plans/"
+    },
+    {
+      "plan": "Grok Plus / Super / Ultra (X Sub)",
+      "us_usd": 8.0,
+      "cheapest_region": "United States Web (Already Lowest)",
+      "local_price": "$8 / $100 / $200",
+      "usd_equiv": 8.0,
+      "savings_pct": 0,
+      "source": "https://grok.com/"
+    },
+    {
+      "plan": "Grok Premium (X Premium+)",
+      "us_usd": 30.0,
+      "cheapest_region": "Canada (iOS Store)",
+      "local_price": "CAD 41.99",
+      "usd_equiv": 29.26,
+      "savings_pct": 2,
+      "source": "https://grok.com/"
+    }
+  ],
+  "official_llm_api_rates_per_1m_usd": [
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6-luna",
+      "input": 0.1,
+      "cached": 0.01,
+      "output": 0.5,
+      "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.1-terra",
+      "input": 1.0,
+      "cached": 0.05,
+      "output": 5.0,
+      "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.2-sol",
+      "input": 2.0,
+      "cached": 0.1,
+      "output": 10.0,
+      "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "provider": "OpenAI",
+      "model": "gpt-6.3-astra",
+      "input": 8.0,
+      "cached": 0.4,
+      "output": 40.0,
+      "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Haiku 5.5",
+      "input": 0.1,
+      "cached": 0.01,
+      "output": 0.5,
+      "source": "https://claude.com/pricing"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "input": 2.0,
+      "cached": 0.1,
+      "output": 10.0,
+      "source": "https://claude.com/pricing"
+    },
+    {
+      "provider": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "input": 4.0,
+      "cached": 0.2,
+      "output": 20.0,
+      "source": "https://claude.com/pricing"
+    },
+    {
+      "provider": "Google Gemini",
+      "model": "gemini-3.8-flash (50% intro until 2026-12-31)",
+      "input": 0.75,
+      "cached": 0.0375,
+      "output": 3.75,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "provider": "Google Gemini",
+      "model": "gemini-helium (40%+ fewer output tokens)",
+      "input": 1.5,
+      "cached": 0.075,
+      "output": 7.5,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "provider": "Google Gemini",
+      "model": "gemini-4-hydrogen (Free Tier + Paid)",
+      "input": 1.5,
+      "cached": 0.075,
+      "output": 7.5,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "provider": "Google Gemini",
+      "model": "gemini-4-neon",
+      "input": 3.0,
+      "cached": 0.15,
+      "output": 15.0,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "provider": "Google Gemini",
+      "model": "gemini-4-carbon",
+      "input": 4.0,
+      "cached": 0.2,
+      "output": 20.0,
+      "source": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "DeepSeek-V4.1-Flash (Off-Peak UTC)",
+      "input": 0.15,
+      "cached": 0.003,
+      "output": 0.6,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "provider": "DeepSeek",
+      "model": "DeepSeek-V4-Pro (Off-Peak UTC)",
+      "input": 0.66,
+      "cached": 0.022,
+      "output": 1.98,
+      "source": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "provider": "xAI",
+      "model": "Grok 4.7 (<200K)",
+      "input": 2.0,
+      "cached": 0.5,
+      "output": 6.0,
+      "source": "https://docs.x.ai/docs/models"
+    },
+    {
+      "provider": "Prime Intellect",
+      "model": "INTELLECT-4 (284B/13B MoE, :free on OpenRouter)",
+      "input": 0.1,
+      "cached": null,
+      "output": 0.4,
+      "source": "https://www.primeintellect.ai/blog/intellect-4"
+    },
+    {
+      "provider": "Alibaba Qwen",
+      "model": "Qwen4-35B-A3B (Model Studio / $0.02-$0.15 OpenRouter)",
+      "input": 0.06,
+      "cached": 0.003,
+      "output": 0.36,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/models"
+    },
+    {
+      "provider": "Tencent (OpenRouter)",
+      "model": "Hy4.1 Flash (220.3B/12B MoE, 1M ctx)",
+      "input": 0.035,
+      "cached": 0.0015,
+      "output": 0.1405,
+      "source": "https://openrouter.ai/tencent/hy4.1-flash"
+    },
+    {
+      "provider": "Alibaba Qwen",
+      "model": "Qwen4-Max (2.4T/71B MoE)",
+      "input": 1.5,
+      "cached": 0.075,
+      "output": 4.5,
+      "source": "https://www.alibabacloud.com/help/en/model-studio/models"
+    }
+  ],
+  "urgent_dec_2026_perks_and_vps": [
+    {
+      "vendor": "xAI Grok Bot 2x Weekly Limits",
+      "offer": "Doubled 2x weekly usage pool on individual Grok Bot plans (Premium $30, Super $100, Ultra $200; +2 free weeks US referral)",
+      "deadline": "2027-01-04",
+      "official_url": "https://grok.com/product/bot",
+      "source_post": "https://x.com/bot/status/2135511441415491678"
+    },
+    {
+      "vendor": "Google Antigravity Holiday Quota Reset",
+      "offer": "100% free surprise full Gemini quota reset ('holiday reset, on us', weekly refresh date unchanged)",
+      "status": "Active Dec 24-25",
+      "official_url": "https://antigravity.google/",
+      "source_post": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
+    },
+    {
+      "vendor": "OpenAI ChatGPT Skydive Holiday Promo",
+      "offer": "Free 60 min/week Skydive computer-use on Mac/Win desktop for Plus (non-EEA/UK/CH) & Business Standard (separate from Codex limits)",
+      "deadline": "2027-01-02",
+      "official_url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
+    },
+    {
+      "vendor": "Prime Intellect INTELLECT-4 (:free)",
+      "offer": "$0/$0 MIT 284B/13B MoE RLM on OpenRouter (20 RPM / 50 RPD no card, 1M context)",
+      "status": "Active",
+      "official_url": "https://openrouter.ai/prime-intellect/intellect-4:free"
+    },
+    {
+      "vendor": "Alibaba Cloud Model Studio (Qwen4)",
+      "offer": "1M free tokens per model for 90 days (card required; disable PayGo fallback)",
+      "status": "Active",
+      "official_url": "https://www.alibabacloud.com/help/en/model-studio/models"
+    },
+    {
+      "vendor": "Anthropic Claude 5.6 Holiday Promo",
+      "offer": "Up to 2x paid usage limits (Dec 21–Jan 3) + Sonnet 5.6 FREE default on claude.ai",
+      "deadline": "2027-01-03",
+      "official_url": "https://claude.com/pricing"
+    },
+    {
+      "vendor": "ClearPix AI (Studio Free 4K Compute)",
+      "offer": "Free 4K video/image upscaling compute: 2 daily no-signup tries + 5s true-4K preview + 20 free REST API credits (no card, AAC preserved)",
+      "status": "Active daily",
+      "official_url": "https://clearpixai.com/"
+    },
+    {
+      "vendor": "Google AI Pro Student",
+      "offer": "12 months FREE ($239.88 value + 5TB)",
+      "deadline": "2026-12-31",
+      "official_url": "https://gemini.google/students/"
+    },
+    {
+      "vendor": "ElevenLabs Holiday Starter & Creator",
+      "offer": "$1 Starter first month (reg. $6/mo) + $11 Creator first month (reg. $22/mo)",
+      "deadline": "2027-01-12",
+      "official_url": "https://elevenlabs.io/pricing"
+    },
+    {
+      "vendor": "ReelPenny (Studio Free Avatar API)",
+      "offer": "$1.00 (~300s) free per-second AI Avatar API credit on signup + open-source @reelpenny/mcp-server (Web $2.99/15m)",
+      "status": "Active",
+      "official_url": "https://reelpenny.com/docs/"
+    },
+    {
+      "vendor": "OpenRouter Free Models",
+      "offer": "14 live :free endpoints + openrouter/free router (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
+      "status": "Active daily",
+      "official_url": "https://openrouter.ai/collections/free-models",
+      "source_post": "https://x.com/lwssfxhj/status/2132909482665705648"
+    },
+    {
+      "vendor": "SambaNova Cloud Free Tier",
+      "offer": "No-card Free Tier: 20 RPM / 20 RPD / 200K TPD (gpt-oss-120b, gemma-4-31B-it)",
+      "status": "Active",
+      "official_url": "https://cloud.sambanova.ai/"
+    },
+    {
+      "vendor": "ElevenLabs Student Grants",
+      "offer": "3 months free Creator (18+ US/CA/EU27/UK/AU) + 1 year free ElevenReader Ultra (.edu)",
+      "status": "Active",
+      "official_url": "https://elevenlabs.io/students"
+    },
+    {
+      "vendor": "Groq Cloud Free LPU API",
+      "offer": "Free ~30 RPM / 1,000 RPD Llama/Qwen/Whisper API (no card)",
+      "status": "Active",
+      "official_url": "https://groq.com/pricing/"
+    },
+    {
+      "vendor": "Cloudflare Workers AI + Edge Stack",
+      "offer": "10,000 free AI Neurons/day + Pages + 5M D1 reads/day ($0 forever)",
+      "status": "Always free",
+      "official_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+    },
+    {
+      "vendor": "NVIDIA NIM & Kaggle Free GPU",
+      "offer": "Free exploratory NIM API credits + Kaggle 30h/wk T4x2/P100 GPU (no card)",
+      "status": "Active",
+      "official_url": "https://build.nvidia.com/"
+    },
+    {
+      "vendor": "Notion Education Plus",
+      "offer": "$0 full Plus workspace for accredited students/teachers (no card)",
+      "status": "Active",
+      "official_url": "https://www.notion.com/product/notion-for-education"
+    },
+    {
+      "vendor": "Microsoft Founders Hub & AWS Activate Founders",
+      "offer": "No-VC startup credits: AWS $1k-$5k + Azure/OpenAI $200-$150k milestones",
+      "status": "Active",
+      "official_url": "https://www.microsoft.com/en-us/startups"
+    },
+    {
+      "vendor": "GitHub Student Developer Pack",
+      "offer": "Free Copilot + $200 DO + JetBrains",
+      "status": "Active year-round",
+      "official_url": "https://education.github.com/pack"
+    },
+    {
+      "vendor": "Modal Serverless GPU",
+      "offer": "$30/month recurring free compute",
+      "status": "Active",
+      "official_url": "https://modal.com/pricing"
+    },
+    {
+      "vendor": "Oracle Cloud Always Free ARM VPS",
+      "offer": "4 Ampere A1 OCPU / 24GB RAM / 200GB forever ($0 card verification)",
+      "status": "Always free",
+      "official_url": "https://www.oracle.com/cloud/free/"
+    },
+    {
+      "vendor": "RackNerd Holiday KVM VPS",
+      "offer": "$15.98-$27.98/yr locked renewal + Dec 31 Giveaway",
+      "official_url": "https://www.racknerd.com/"
+    },
+    {
+      "vendor": "CloudCone LA Flash VPS",
+      "offer": "$10.24-$13.59/yr recurring (Alipay/PayPal)",
+      "official_url": "https://cloudcone.com/"
+    },
+    {
+      "vendor": "Netcup AMD EPYC Deals",
+      "offer": "Gen 12.5 VPS & Root Servers + €5 new-customer voucher",
+      "official_url": "https://www.netcup.com/en/deals"
+    },
+    {
+      "vendor": "Hetzner Cloud CX23",
+      "offer": "€5.49/mo (2 vCPU, 4GB, 20TB) — verified no fake Xmas promo codes",
+      "official_url": "https://www.hetzner.com/cloud/"
+    }
+  ]
+}
