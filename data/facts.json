@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-26T11:35:47Z",
+  "last_verified_utc": "2026-12-27T01:26:42Z",
   "supported_languages": [
     "en",
     "zh",
@@ -102,6 +102,26 @@
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "ling-3-3-flash",
+      "name": "inclusionAI Ling-3.3-flash (560B/25B Hybrid-Linear MoE)",
+      "lab": "inclusionAI (Ant Group)",
+      "release_date": "2026-12-24",
+      "access": "Open Weights (MIT) on Hugging Face & ModelScope + DSpark Drafter",
+      "pricing": "$0 MIT open weights (OpenRouter hosted endpoint pending)",
+      "benchmarks": "AA Index v5.1.1 41 (+11 pts), 39.0% Terminal-Bench-Science, 78.7 AutomationBench-AA, 40% fewer hallucinations",
+      "url": "https://aifrontierdb.com/models/ling-3-3-flash/"
+    },
+    {
+      "slug": "muse-glimmer-1-5",
+      "name": "Meta Muse Glimmer 1.5 (29.6B Dense Multimodal + DFlash2)",
+      "lab": "Meta Superintelligence Labs",
+      "release_date": "2026-12-18",
+      "access": "Open Weights (Apache 2.0, #1 HF Trending, NVFP4/INT4 QAD) + Live OpenRouter API",
+      "pricing": "$0 local (muse-inference / GGUF) · OpenRouter $0.30/$1.20 per 1M ($0.04 cache read)",
+      "benchmarks": "AA Index v5.0.2 34 (68% fewer output tokens than Qwen4-35B-A3B), 74.1% DeepSWE v1.1, 32.1% OSWorld v2.1, 80 MMMU Pro",
+      "url": "https://aifrontierdb.com/models/muse-glimmer-1-5/"
+    },
     {
       "slug": "hy4-1-flash",
       "name": "Tencent Hy4.1 Flash (220.3B/12B MoE + Engram + DFly2.1)",
@@ -217,8 +237,8 @@
       "name": "Kimi K3.2 Flash",
       "lab": "Moonshot AI",
       "release_date": "2026-12-22",
-      "access": "Live in Kimi.ai / Kimi Work / Kimi Code (API & Open Weights Rolling Out)",
-      "pricing": "Announced API: $0.30/$1.20 per 1M ($0.006 cached input)",
+      "access": "Live in Kimi.ai / Kimi Work / Kimi Code & OpenRouter API",
+      "pricing": "Live OpenRouter & Official API: $0.30/$1.20 per 1M ($0.006 cached input)",
       "benchmarks": "1M multimodal (text/image/video), AA Index 43, 93.2% GPQA-Diamond, 82.1 OSWorld v2.1",
       "url": "https://aifrontierdb.com/models/kimi-k3-2-flash/"
     },
@@ -251,8 +271,8 @@
       "url": "https://aifrontierdb.com/models/gpt-6-3-astra/"
     }
   ],
-  "fx_reference_utc": "2026-12-26T00:02:31Z",
-  "fx_usd_to_cny": 6.6886,
+  "fx_reference_utc": "2026-12-27T00:02:31Z",
+  "fx_usd_to_cny": 6.6903,
   "regional_subscription_lowest_prices": [
     {
       "plan": "ChatGPT Go",
@@ -488,9 +508,32 @@
       "cached": 0.075,
       "output": 4.5,
       "source": "https://www.alibabacloud.com/help/en/model-studio/models"
+    },
+    {
+      "provider": "Meta (OpenRouter)",
+      "model": "Muse Glimmer 1.5 (30B, Apache 2.0)",
+      "input": 0.3,
+      "cached": 0.04,
+      "output": 1.2,
+      "source": "https://openrouter.ai/meta/muse-glimmer-1.5"
+    },
+    {
+      "provider": "OpenAI (Daybreak Red)",
+      "model": "gpt-6.2-cyber (<=272K)",
+      "input": 40.0,
+      "cached": 2.0,
+      "output": 200.0,
+      "source": "https://platform.openai.com/docs/pricing"
     }
   ],
   "urgent_dec_2026_perks_and_vps": [
+    {
+      "vendor": "Google Vids 25 Free AI Videos",
+      "offer": "$0 for up to 25 AI videos (up from 4/mo, powered by Omni 2.1 Flash & Lyria 3.5) for personal Google & Workspace accounts at vids.new",
+      "deadline": "2027-01-31",
+      "official_url": "https://vids.new",
+      "source_post": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+    },
     {
       "vendor": "xAI Grok Bot 2x Weekly Limits",
       "offer": "Doubled 2x weekly usage pool on individual Grok Bot plans (Premium $30, Super $100, Ultra $200; +2 free weeks US referral)",
@@ -501,7 +544,7 @@
     {
       "vendor": "Google Antigravity Holiday Quota Reset",
       "offer": "100% free surprise full Gemini quota reset ('holiday reset, on us', weekly refresh date unchanged)",
-      "status": "Active Dec 24-25",
+      "status": "Active Dec 24-27",
       "official_url": "https://antigravity.google/",
       "source_post": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
     },
@@ -555,7 +598,7 @@
     },
     {
       "vendor": "OpenRouter Free Models",
-      "offer": "14 live :free endpoints + openrouter/free router (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
+      "offer": "14 live :free endpoints + openrouter/free router across 495 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
       "status": "Active daily",
       "official_url": "https://openrouter.ai/collections/free-models",
       "source_post": "https://x.com/lwssfxhj/status/2132909482665705648"
