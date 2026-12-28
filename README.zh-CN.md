@@ -1,9 +1,9 @@
 # 2026 全球 AI 订阅官方底价、实时羊毛截止日 & 大模型每美元性价比榜（每日自动核验）
 
-> **[AI Frontier DB](https://aifrontierdb.com/zh/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) 官方开源数据仓** —— 每天自动同步 **33 国官方 AI 订阅低价表**（ChatGPT / Claude / Google AI Pro / Grok）、**LMArena 11 维盲测 × OpenRouter 495 款实时 API 价交叉计算的「每美元 Elo 性价比榜」**，以及 **官方免费羊毛与截止倒计时**。拒绝拼车黑卡、100% 一手官网核验，全部 CSV/JSON 数据按 **CC BY 4.0** 开源。
+> **[AI Frontier DB](https://aifrontierdb.com/zh/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) 官方开源数据仓** —— 每天自动同步 **33 国官方 AI 订阅低价表**（ChatGPT / Claude / Google AI Pro / Grok）、**LMArena 11 维盲测 × OpenRouter 496 款实时 API 价交叉计算的「每美元 Elo 性价比榜」**，以及 **官方免费羊毛与截止倒计时**。拒绝拼车黑卡、100% 一手官网核验，全部 CSV/JSON 数据按 **CC BY 4.0** 开源。
 
 **语言切换**：[English](README.md) | **简体中文**  
-**最新自动核验（UTC）**：`2026-12-27T01:26:42Z`（`2026-12-27`）· **实时参考汇率**：`1 USD = ¥6.6903 CNY`
+**最新自动核验（UTC）**：`2026-12-28T01:26:55Z`（`2026-12-28`）· **实时参考汇率**：`1 USD = ¥6.6857 CNY`
 
 ### 免费在线交互工具（免登录、支持导出高清长图 PNG）
 
@@ -12,15 +12,17 @@
 | **30 秒 AI 选套餐顾问 + 省钱诊断长图 PNG** | 选所在国家、月预算、是否学生/无海外卡 -> 一键算出合规最划算方案 + DeepSeek 避坑点评 + 可保存分享长图 PNG + Bot 提示词 | [打开中文 AI 选套餐顾问](https://aifrontierdb.com/zh/advisor/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **11 维 LMArena 权威榜 & 每美元 Elo 性价比榜** | 文本/编程/视觉/图生视频/每美元性价比全覆盖，支持一键导出 PNG 长图 / CSV / PDF | [打开每美元性价比榜](https://aifrontierdb.com/zh/leaderboard/?tab=__value&utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **全球 33 国官方 AI 订阅比价表** | 实测对比 ChatGPT Plus/Pro、Claude Pro/Max、Google AI Pro、Grok 最低官价地区与真实税费规则 | [查全网最低价地区](https://aifrontierdb.com/zh/subscriptions/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
-| **今日有效官方羊毛 & 免费算力清单** | 汇总全部 34 条官网核验免费活动、12/31 截止学生福利、免绑卡免费 API 与圣诞 VPS | [看最新羊毛活动](https://aifrontierdb.com/zh/deals/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
+| **今日有效官方羊毛 & 免费算力清单** | 汇总全部 36 条官网核验免费活动、12/31 截止学生福利、免绑卡免费 API 与圣诞 VPS | [看最新羊毛活动](https://aifrontierdb.com/zh/deals/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **16 家 AI 平台实时宕机雷达** | 实时检测 OpenAI / Anthropic / Google / xAI / DeepSeek / OpenRouter 是否挂了 | [打开实时宕机监控](https://aifrontierdb.com/zh/radar/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 
 ---
 
-## 一、即将截止的官方大羊毛（2026-12-27 实测有效）
+## 一、即将截止的官方大羊毛（2026-12-28 实测有效）
 
 | 厂商 / 活动 | 官方核验福利 | 领取条件与截止时间 | 官方入口 |
 | :--- | :--- | :--- | :--- |
+| **OpenAI ChatGPT & Codex — Rolling Dec 25–27+ Holiday Quota Resets** | Back-to-Back Full Shared Token Pool Resets (Plus, Pro & Codex) | Auto-applied globally (15–30m rollout lag) · Check Codex app Settings > Usage & billing or CLI /status | [Official](https://chatgpt.com/pricing/) |
+| **SubQ Savant 1.5 — 50% Off 4M-Context API ($0.05/$0.25 · Zero Long-Ctx Fee)** | $0.05/$0.25 per 1M Promo (Reg. $0.10/$0.50 · $0.005 Cache · 4M Ctx) | Live on OpenRouter (subquadratic/subq-savant-1.5) & subq.ai thru Dec 27 11:59pm PST (Dec 28 15:59 CST) | [Official](https://subq.ai/pricing) |
 | **Google Vids — 25 Free AI Videos (Omni 2.1 Flash & Lyria 3.5)** | $0 for Up to 25 AI Videos (Up from 4/mo · Ends Jan 31, 2027) | All personal Google & Workspace accounts at vids.new · Templates, personal avatars, captions & music | [Official](https://vids.new) |
 | **xAI Grok Bot — 2× Doubled Weekly Limits (Individual Plans)** | 2× Weekly Usage Pool Through Jan 4, 2027 (+2 Free Weeks US Referral) | Premium ($30) / Super ($100) / Ultra ($200) individual plans (Plus $8 excludes Grok Bot) · Ends Jan 4, 2027 | [Official](https://grok.com/product/bot) |
 | **Google Antigravity — Christmas Free Gemini Quota Reset ("Holiday Reset, On Us")** | 100% Free Full Gemini Quota Refresh (Weekly Reset Schedule Unchanged) | Auto-applied in Antigravity (Santa hat icon top-left) · Keeps original weekly refresh timer intact · No extra payment | [Official](https://antigravity.google/) |
@@ -41,23 +43,23 @@
 
 | 官方套餐 | 美区原价 | 最低官方地区 | 当地标价 | 折合 USD / 人民币 | 较美区省 | 官方入口 |
 | :--- | :---: | :--- | :--- | :---: | :---: | :--- |
-| **ChatGPT Go** | $8.00 | 埃及 (`EG`) | `EGP 192.98` | **$3.58** (约 ¥24.0) | **省 55%** | [官网](https://chatgpt.com/pricing/) |
-| **ChatGPT Plus** | $20.00 | 菲律宾 (`PH`) | `₱982.14 (₱999 incl. VAT)` | **$15.32** (约 ¥102.5) | **省 23%** | [官网](https://chatgpt.com/pricing/) |
-| **ChatGPT Pro 100** | $100.00 | 墨西哥 (`MX`) | `MX$1,700` | **$85.59** (约 ¥572.6) | **省 14%** | [官网](https://chatgpt.com/pricing/) |
-| **ChatGPT Pro 200** | $200.00 | 菲律宾 (`PH`) | `₱8,919.64 (₱9,990 incl. VAT)` | **$139.12** (约 ¥930.8) | **省 30%** | [官网](https://chatgpt.com/pricing/) |
-| **ChatGPT Pro 500** | $500.00 | 智利 (`CL`) | `CLP 428,563` | **$422.66** (约 ¥2827.7) | **省 15%** | [官网](https://chatgpt.com/pricing/) |
-| **Claude Pro** | $20.00 | 巴基斯坦 (`PK`) | `PKR 4,900` | **$17.73** (约 ¥118.6) | **省 11%** | [官网](https://claude.com/pricing) |
-| **Claude Pro Annual** | $200.00 | 埃及 (`EG`) | `EGP 9,999.99 / yr` | **$185.60** (约 ¥1241.7) | **省 7%** | [官网](https://claude.com/pricing) |
-| **Claude Max ($100 · incl. $100 API)** | $100.00 | 新西兰 (`NZ`) | `NZ$173.91` | **$93.76** (约 ¥627.3) | **省 6%** | [官网](https://claude.com/pricing) |
-| **Claude Ultra / Max 20x ($200 · incl. $200 API)** | $200.00 | 新西兰 (`NZ`) | `NZ$347.83` | **$187.52** (约 ¥1254.6) | **省 6%** | [官网](https://claude.com/pricing) |
+| **ChatGPT Go** | $8.00 | 埃及 (`EG`) | `EGP 192.98` | **$3.58** (约 ¥23.9) | **省 55%** | [官网](https://chatgpt.com/pricing/) |
+| **ChatGPT Plus** | $20.00 | 菲律宾 (`PH`) | `₱982.14 (₱999 incl. VAT)` | **$15.32** (约 ¥102.4) | **省 23%** | [官网](https://chatgpt.com/pricing/) |
+| **ChatGPT Pro 100** | $100.00 | 墨西哥 (`MX`) | `MX$1,700` | **$85.59** (约 ¥572.2) | **省 14%** | [官网](https://chatgpt.com/pricing/) |
+| **ChatGPT Pro 200** | $200.00 | 菲律宾 (`PH`) | `₱8,919.64 (₱9,990 incl. VAT)` | **$139.11** (约 ¥930.0) | **省 30%** | [官网](https://chatgpt.com/pricing/) |
+| **ChatGPT Pro 500** | $500.00 | 智利 (`CL`) | `CLP 428,563` | **$422.83** (约 ¥2826.9) | **省 15%** | [官网](https://chatgpt.com/pricing/) |
+| **Claude Pro** | $20.00 | 巴基斯坦 (`PK`) | `PKR 4,900` | **$17.71** (约 ¥118.4) | **省 11%** | [官网](https://claude.com/pricing) |
+| **Claude Pro Annual** | $200.00 | 埃及 (`EG`) | `EGP 9,999.99 / yr` | **$185.59** (约 ¥1240.8) | **省 7%** | [官网](https://claude.com/pricing) |
+| **Claude Max ($100 · incl. $100 API)** | $100.00 | 新西兰 (`NZ`) | `NZ$173.91` | **$93.76** (约 ¥626.9) | **省 6%** | [官网](https://claude.com/pricing) |
+| **Claude Ultra / Max 20x ($200 · incl. $200 API)** | $200.00 | 新西兰 (`NZ`) | `NZ$347.83` | **$187.52** (约 ¥1253.7) | **省 6%** | [官网](https://claude.com/pricing) |
 | **Google AI Plus** | $4.99 | 玻利维亚 (`BO`) | `BOB 34.99` | **$3.00** (约 ¥20.1) | **省 40%** | [官网](https://one.google.com/about/google-ai-plans/) |
 | **Google AI Pro (+5TB)** | $19.99 | 玻利维亚 (`BO`) | `BOB 139.99` | **$11.99** (约 ¥80.2) | **省 40%** | [官网](https://one.google.com/about/google-ai-plans/) |
-| **Google AI Ultra 5x** | $99.99 | 孟加拉 (`BD`) | `BDT 8,100` | **$64.83** (约 ¥433.7) | **省 35%** | [官网](https://one.google.com/about/google-ai-plans/) |
-| **Google AI Ultra 20x (+20–30TB)** | $199.99 | 玻利维亚 (`BO`) | `BOB 1,399.99` | **$119.88** (约 ¥802.0) | **省 40%** | [官网](https://one.google.com/about/google-ai-plans/) |
+| **Google AI Ultra 5x** | $99.99 | 孟加拉 (`BD`) | `BDT 8,100` | **$64.70** (约 ¥432.6) | **省 35%** | [官网](https://one.google.com/about/google-ai-plans/) |
+| **Google AI Ultra 20x (+20–30TB)** | $199.99 | 玻利维亚 (`BO`) | `BOB 1,399.99` | **$119.96** (约 ¥802.0) | **省 40%** | [官网](https://one.google.com/about/google-ai-plans/) |
 | **Grok Plus (X Sub)** | $8.00 | 美国 (`US`) | `$8.00 ($80/yr)` | **$8.00** (约 ¥53.5) | 美区基准 | [官网](https://grok.com/) |
-| **Grok Premium (4x · Grok Bot + X Premium+)** | $30.00 | 加拿大 (`CA`) | `CA$41.99` | **$29.26** (约 ¥195.8) | **省 2%** | [官网](https://grok.com/) |
-| **Grok Super (15x · Priority)** | $100.00 | 美国 (`US`) | `$100.00 ($1,000/yr)` | **$100.00** (约 ¥669.0) | 美区基准 | [官网](https://grok.com/) |
-| **Grok Ultra (50x · Frontier)** | $200.00 | 美国 (`US`) | `$200.00 ($2,000/yr)` | **$200.00** (约 ¥1338.1) | 美区基准 | [官网](https://grok.com/) |
+| **Grok Premium (4x · Grok Bot + X Premium+)** | $30.00 | 加拿大 (`CA`) | `CA$41.99` | **$29.27** (约 ¥195.7) | **省 2%** | [官网](https://grok.com/) |
+| **Grok Super (15x · Priority)** | $100.00 | 美国 (`US`) | `$100.00 ($1,000/yr)` | **$100.00** (约 ¥668.6) | 美区基准 | [官网](https://grok.com/) |
+| **Grok Ultra (50x · Frontier)** | $200.00 | 美国 (`US`) | `$200.00 ($2,000/yr)` | **$200.00** (约 ¥1337.1) | 美区基准 | [官网](https://grok.com/) |
 
 ---
 
@@ -69,19 +71,19 @@
 | :-: | :--- | :--- | :-: | :---: | :---: | :-: | :-: |
 | #1 | **GLM 5.3 Flash** | Zhipu GLM | 1470 | `$0.075` / `$0.250` | **¥0.79/百万** | **12,379 Elo/$** | 1M |
 | #2 | **MiMo-V2.6-Pro** | Xiaomi | 1492 | `$0.435` / `$0.870` | **¥3.64/百万** | **2,744 Elo/$** | 1M |
-| #3 | **GLM 5.3 FlashX Legal** | Zhipu GLM | 1470 | `$0.370` / `$1.250` | **¥3.95/百万** | **2,492 Elo/$** | 1M |
-| #4 | **GLM 5.3 FlashX** | Zhipu GLM | 1470 | `$0.370` / `$1.250` | **¥3.95/百万** | **2,492 Elo/$** | 1M |
-| #5 | **Gemini 3 Flash Preview** | Google | 1466 | `$0.500` / `$3.000` | **¥7.53/百万** | **1,303 Elo/$** | 1M |
-| #6 | **Gemini 3.7 Flash** | Google | 1490 | `$0.750` / `$3.750` | **¥10.04/百万** | **993 Elo/$** | 1M |
-| #7 | **GLM 5.1** | Zhipu GLM | 1463 | `$0.966` / `$3.036` | **¥9.93/百万** | **986 Elo/$** | 204K |
-| #8 | **Gemini 3.6 Flash** | Google | 1479 | `$0.750` / `$3.750` | **¥10.04/百万** | **986 Elo/$** | 1M |
-| #9 | **Gemini 3.8 Flash** | Google | 1501 | `$0.825` / `$4.125` | **¥11.04/百万** | **910 Elo/$** | 1M |
-| #10 | **Muse Spark 1.2** | Meta | 1484 | `$1.250` / `$4.250` | **¥13.38/百万** | **742 Elo/$** | 1M |
-| #11 | **Muse Spark 1.1** | Meta | 1479 | `$1.250` / `$4.250` | **¥13.38/百万** | **740 Elo/$** | 1M |
-| #12 | **Muse Spark Open** | Meta | 1475 | `$1.250` / `$4.250` | **¥13.38/百万** | **738 Elo/$** | 1M |
-| #13 | **Muse Spark 1.3** | Meta | 1475 | `$1.250` / `$4.250` | **¥13.38/百万** | **738 Elo/$** | 1M |
-| #14 | **Qwen3.7 Max** | Alibaba Qwen | 1474 | `$1.475` / `$4.425` | **¥14.80/百万** | **666 Elo/$** | 1M |
-| #15 | **Gemini 4 Hydrogen** | Google | 1506 | `$1.500` / `$7.500` | **¥20.07/百万** | **502 Elo/$** | 1M |
+| #3 | **GLM 5.3 FlashX Legal** | Zhipu GLM | 1470 | `$0.370` / `$1.250` | **¥3.94/百万** | **2,492 Elo/$** | 1M |
+| #4 | **GLM 5.3 FlashX** | Zhipu GLM | 1470 | `$0.370` / `$1.250` | **¥3.94/百万** | **2,492 Elo/$** | 1M |
+| #5 | **Gemini 3 Flash Preview** | Google | 1466 | `$0.500` / `$3.000` | **¥7.52/百万** | **1,303 Elo/$** | 1M |
+| #6 | **Gemini 3.7 Flash** | Google | 1490 | `$0.750` / `$3.750` | **¥10.03/百万** | **993 Elo/$** | 1M |
+| #7 | **Gemini 3.6 Flash** | Google | 1479 | `$0.750` / `$3.750` | **¥10.03/百万** | **986 Elo/$** | 1M |
+| #8 | **Gemini 3.8 Flash** | Google | 1501 | `$0.825` / `$4.125` | **¥11.03/百万** | **910 Elo/$** | 1M |
+| #9 | **Muse Spark 1.2** | Meta | 1484 | `$1.250` / `$4.250` | **¥13.37/百万** | **742 Elo/$** | 1M |
+| #10 | **Muse Spark 1.1** | Meta | 1479 | `$1.250` / `$4.250` | **¥13.37/百万** | **740 Elo/$** | 1M |
+| #11 | **Muse Spark Open** | Meta | 1475 | `$1.250` / `$4.250` | **¥13.37/百万** | **738 Elo/$** | 1M |
+| #12 | **Muse Spark 1.3** | Meta | 1475 | `$1.250` / `$4.250` | **¥13.37/百万** | **738 Elo/$** | 1M |
+| #13 | **Qwen3.7 Max** | Alibaba Qwen | 1474 | `$1.475` / `$4.425` | **¥14.79/百万** | **666 Elo/$** | 1M |
+| #14 | **Gemini 4 Hydrogen** | Google | 1506 | `$1.500` / `$7.500` | **¥20.06/百万** | **502 Elo/$** | 1M |
+| #15 | **Gemini Helium Latest** | Google | 1504 | `$1.500` / `$7.500` | **¥20.06/百万** | **501 Elo/$** | 1M |
 
 ---
 

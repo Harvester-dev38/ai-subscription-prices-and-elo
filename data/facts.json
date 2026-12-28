@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-27T01:26:42Z",
+  "last_verified_utc": "2026-12-28T01:26:55Z",
   "supported_languages": [
     "en",
     "zh",
@@ -102,6 +102,26 @@
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "subq-savant-1-5",
+      "name": "SubQ Savant 1.5 (4M Context Sparse Attention)",
+      "lab": "Subquadratic",
+      "release_date": "2026-12-21",
+      "access": "Live Public API (subq.ai & OpenRouter subquadratic/subq-savant-1.5)",
+      "pricing": "$0.10/$0.50 list ($0.01 cache, zero >300K surcharge) · $0.05/$0.25 OpenRouter & Dec 27 PST promo",
+      "benchmarks": "73.7% SWE-Atlas-QnA-AA (#1), 51.3 AA Coding Agent Index, 90.8% RULER at 4M context",
+      "url": "https://aifrontierdb.com/models/subq-savant-1-5/"
+    },
+    {
+      "slug": "nemotron-cascade-3-30b-a3b",
+      "name": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B (31.6B/3B Hybrid Mamba-MoE)",
+      "lab": "NVIDIA Nemotron Labs",
+      "release_date": "2026-12-18",
+      "access": "Open Weights (OpenMDW-1.1 on Hugging Face #7 Trending + GGUF)",
+      "pricing": "$0 Open Weights (vLLM >=0.25.1 / llama.cpp)",
+      "benchmarks": "95.3 SWE Pro V2, 79.2 SWE Pro V2 Hard, 75.7 SWE Verified, 85.3 Terminal Bench 2.1, 93.8 AIME26",
+      "url": "https://aifrontierdb.com/models/nemotron-cascade-3-30b-a3b/"
+    },
     {
       "slug": "ling-3-3-flash",
       "name": "inclusionAI Ling-3.3-flash (560B/25B Hybrid-Linear MoE)",
@@ -271,8 +291,8 @@
       "url": "https://aifrontierdb.com/models/gpt-6-3-astra/"
     }
   ],
-  "fx_reference_utc": "2026-12-27T00:02:31Z",
-  "fx_usd_to_cny": 6.6903,
+  "fx_reference_utc": "2026-12-28T00:02:31Z",
+  "fx_usd_to_cny": 6.6857,
   "regional_subscription_lowest_prices": [
     {
       "plan": "ChatGPT Go",
@@ -297,7 +317,7 @@
       "us_usd": 200.0,
       "cheapest_region": "Philippines",
       "local_price": "PHP 8,919.64 ex-VAT (PHP 9,990 incl. VAT)",
-      "usd_equiv": 139.14,
+      "usd_equiv": 139.11,
       "savings_pct": 30,
       "source": "https://chatgpt.com/pricing/"
     },
@@ -306,7 +326,7 @@
       "us_usd": 20.0,
       "cheapest_region": "Pakistan (iOS Store)",
       "local_price": "PKR 4,900",
-      "usd_equiv": 17.72,
+      "usd_equiv": 17.71,
       "savings_pct": 11,
       "source": "https://claude.com/pricing"
     },
@@ -315,7 +335,7 @@
       "us_usd": 100.0,
       "cheapest_region": "New Zealand (ex-GST)",
       "local_price": "NZD 173.91",
-      "usd_equiv": 93.73,
+      "usd_equiv": 93.76,
       "savings_pct": 6,
       "source": "https://claude.com/pricing"
     },
@@ -351,7 +371,7 @@
       "us_usd": 30.0,
       "cheapest_region": "Canada (iOS Store)",
       "local_price": "CAD 41.99",
-      "usd_equiv": 29.26,
+      "usd_equiv": 29.27,
       "savings_pct": 2,
       "source": "https://grok.com/"
     }
@@ -512,10 +532,18 @@
     {
       "provider": "Meta (OpenRouter)",
       "model": "Muse Glimmer 1.5 (30B, Apache 2.0)",
-      "input": 0.3,
-      "cached": 0.04,
+      "input": 0.29,
+      "cached": 0.039,
       "output": 1.2,
       "source": "https://openrouter.ai/meta/muse-glimmer-1.5"
+    },
+    {
+      "provider": "Subquadratic",
+      "model": "SubQ Savant 1.5 (4M context; $0.05/$0.25 OpenRouter & Dec 27 PST promo)",
+      "input": 0.1,
+      "cached": 0.01,
+      "output": 0.5,
+      "source": "https://subq.ai/pricing"
     },
     {
       "provider": "OpenAI (Daybreak Red)",
@@ -527,6 +555,19 @@
     }
   ],
   "urgent_dec_2026_perks_and_vps": [
+    {
+      "vendor": "OpenAI ChatGPT & Codex Holiday Quota Resets",
+      "offer": "Three consecutive rolling holiday resets (Dec 25-27, 4pm PST) on Plus/Pro & Codex shared pools; check via Settings > Usage or CLI /status",
+      "status": "Active Dec 25-27+",
+      "official_url": "https://chatgpt.com/pricing/"
+    },
+    {
+      "vendor": "SubQ Savant 1.5 Launch 50% Promo",
+      "offer": "50% off 4M-context API ($0.05/$0.25 per 1M, $0.005 cache; reg. $0.10/$0.50 flat with zero >300K surcharge)",
+      "deadline": "2026-12-27T23:59-08:00",
+      "official_url": "https://subq.ai/pricing",
+      "source_post": "https://openrouter.ai/subquadratic/subq-savant-1.5"
+    },
     {
       "vendor": "Google Vids 25 Free AI Videos",
       "offer": "$0 for up to 25 AI videos (up from 4/mo, powered by Omni 2.1 Flash & Lyria 3.5) for personal Google & Workspace accounts at vids.new",
@@ -598,7 +639,7 @@
     },
     {
       "vendor": "OpenRouter Free Models",
-      "offer": "14 live :free endpoints + openrouter/free router across 495 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
+      "offer": "14 live :free endpoints + openrouter/free router across 496 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
       "status": "Active daily",
       "official_url": "https://openrouter.ai/collections/free-models",
       "source_post": "https://x.com/lwssfxhj/status/2132909482665705648"
@@ -653,7 +694,7 @@
     },
     {
       "vendor": "Modal Serverless GPU",
-      "offer": "$30/month recurring free compute",
+      "offer": "$30/month recurring free container compute (excludes per-token Model APIs)",
       "status": "Active",
       "official_url": "https://modal.com/pricing"
     },
