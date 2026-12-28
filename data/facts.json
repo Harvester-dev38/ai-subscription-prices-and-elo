@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-28T01:26:55Z",
+  "last_verified_utc": "2026-12-28T03:00:54Z",
   "supported_languages": [
     "en",
     "zh",
@@ -73,29 +73,36 @@
   ],
   "directory_submission_tiers_usd": [
     {
-      "tier": "Free Queued Listing (publish date emailed once approved)",
+      "tier": "Standard Free Queue (45-60 days · no badge required)",
       "price_usd": 0,
       "billing": "free-queue",
       "languages": 7,
       "contact": "qilong16475@gmail.com"
     },
     {
-      "tier": "Fast-Track Verified Listing (48h)",
-      "price_usd": 29,
+      "tier": "Verified Badge Priority (7-14 days · official SVG badge auto-verified)",
+      "price_usd": 0,
+      "billing": "badge-fast-track",
+      "languages": 7,
+      "contact": "qilong16475@gmail.com"
+    },
+    {
+      "tier": "48h Express Verified Listing (zero badge required · 100% refund if rejected)",
+      "price_usd": 19,
       "billing": "one-time",
       "languages": 7,
       "contact": "qilong16475@gmail.com"
     },
     {
-      "tier": "Featured Value Spotlight (Home + Directory)",
-      "price_usd": 99,
+      "tier": "Featured Value Spotlight (24h · Home + Directory · Max 4 Slots)",
+      "price_usd": 79,
       "billing": "monthly",
       "languages": 7,
       "contact": "qilong16475@gmail.com"
     },
     {
-      "tier": "Deep Benchmark & Calculator Partner",
-      "price_usd": 299,
+      "tier": "Deep Benchmark & Calculator Partner (90 days)",
+      "price_usd": 199,
       "billing": "quarterly",
       "languages": 7,
       "contact": "qilong16475@gmail.com"

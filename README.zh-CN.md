@@ -3,7 +3,7 @@
 > **[AI Frontier DB](https://aifrontierdb.com/zh/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) 官方开源数据仓** —— 每天自动同步 **33 国官方 AI 订阅低价表**（ChatGPT / Claude / Google AI Pro / Grok）、**LMArena 11 维盲测 × OpenRouter 496 款实时 API 价交叉计算的「每美元 Elo 性价比榜」**，以及 **官方免费羊毛与截止倒计时**。拒绝拼车黑卡、100% 一手官网核验，全部 CSV/JSON 数据按 **CC BY 4.0** 开源。
 
 **语言切换**：[English](README.md) | **简体中文**  
-**最新自动核验（UTC）**：`2026-12-28T01:26:55Z`（`2026-12-28`）· **实时参考汇率**：`1 USD = ¥6.6857 CNY`
+**最新自动核验（UTC）**：`2026-12-28T03:00:54Z`（`2026-12-28`）· **实时参考汇率**：`1 USD = ¥6.6857 CNY`
 
 ### 免费在线交互工具（免登录、支持导出高清长图 PNG）
 

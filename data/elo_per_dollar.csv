@@ -1,41 +1,41 @@
 ﻿rank,model,openrouter_id,org,country,elo,input_per_1m_usd,output_per_1m_usd,weighted_3to1_usd,elo_per_dollar,context,verified_utc
-1,GLM 5.3 Flash,z-ai/glm-5.3-flash,Zhipu GLM,CN,1470,0.075,0.25,0.1187,12378.9,1048576,2026-12-28T01:26:23Z
-2,MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro,Xiaomi,CN,1492,0.435,0.87,0.5437,2743.9,1048576,2026-12-28T01:26:23Z
-3,GLM 5.3 FlashX Legal,z-ai/glm-5.3-flashx-legal,Zhipu GLM,CN,1470,0.37,1.25,0.59,2491.5,1048576,2026-12-28T01:26:23Z
-4,GLM 5.3 FlashX,z-ai/glm-5.3-flashx,Zhipu GLM,CN,1470,0.37,1.25,0.59,2491.5,1048576,2026-12-28T01:26:23Z
-5,Gemini 3 Flash Preview,google/gemini-3-flash-preview,Google,US,1466,0.5,3.0,1.125,1303.1,1048576,2026-12-28T01:26:23Z
-6,Gemini 3.7 Flash,google/gemini-3.7-flash,Google,US,1490,0.75,3.75,1.5,993.3,1048576,2026-12-28T01:26:23Z
-7,Gemini 3.6 Flash,google/gemini-3.6-flash,Google,US,1479,0.75,3.75,1.5,986.0,1048576,2026-12-28T01:26:23Z
-8,Gemini 3.8 Flash,google/gemini-3.8-flash,Google,US,1501,0.825,4.125,1.65,909.7,1048576,2026-12-28T01:26:23Z
-9,Muse Spark 1.2,meta/muse-spark-1.2,Meta,US,1484,1.25,4.25,2.0,742.0,1048576,2026-12-28T01:26:23Z
-10,Muse Spark 1.1,meta/muse-spark-1.1,Meta,US,1479,1.25,4.25,2.0,739.5,1048576,2026-12-28T01:26:23Z
-11,Muse Spark Open,meta/muse-spark-open,Meta,US,1475,1.25,4.25,2.0,737.5,1048576,2026-12-28T01:26:23Z
-12,Muse Spark 1.3,meta/muse-spark-1.3,Meta,US,1475,1.25,4.25,2.0,737.5,1048576,2026-12-28T01:26:23Z
-13,Qwen3.7 Max,qwen/qwen3.7-max,Alibaba Qwen,CN,1474,1.475,4.425,2.2125,666.2,1000000,2026-12-28T01:26:23Z
-14,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Google,US,1506,1.5,7.5,3.0,502.0,1048576,2026-12-28T01:26:23Z
-15,Gemini Helium Latest,~google/gemini-helium-latest,Google,US,1504,1.5,7.5,3.0,501.3,1048576,2026-12-28T01:26:23Z
-16,Gemini Helium,google/gemini-helium,Google,US,1504,1.5,7.5,3.0,501.3,1048576,2026-12-28T01:26:23Z
-17,Qwen3.8 Max (0902),qwen/qwen3.8-max-0902,Alibaba Qwen,CN,1487,2.0,6.0,3.0,495.7,1000000,2026-12-28T01:26:23Z
-18,GLM 5.1,z-ai/glm-5.1,Zhipu GLM,CN,1463,1.95,6.2,3.0125,485.6,204800,2026-12-28T01:26:23Z
-19,Gemini 3.5 Flash,google/gemini-3.5-flash,Google,US,1483,1.5,9.0,3.375,439.4,1048576,2026-12-28T01:26:23Z
-20,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Anthropic,US,1470,2.0,10.0,4.0,367.5,1000000,2026-12-28T01:26:23Z
-21,Claude Sonnet 5,anthropic/claude-sonnet-5,Anthropic,US,1470,2.0,10.0,4.0,367.5,1000000,2026-12-28T01:26:23Z
-22,Claude Sonnet 5.6,anthropic/claude-sonnet-5.6,Anthropic,US,1458,2.0,10.0,4.0,364.5,1000000,2026-12-28T01:26:23Z
-23,Gemini 3.1 Pro Preview Custom Tools,google/gemini-3.1-pro-preview-customtools,Google,US,1480,2.0,12.0,4.5,328.9,1048576,2026-12-28T01:26:23Z
-24,Gemini 3.1 Pro Preview,google/gemini-3.1-pro-preview,Google,US,1480,2.0,12.0,4.5,328.9,1048576,2026-12-28T01:26:23Z
-25,GPT-5.4,openai/gpt-5.4,OpenAI,US,1469,2.5,15.0,5.625,261.2,1050000,2026-12-28T01:26:23Z
-26,Gemini 4 Neon,google/gemini-4-neon,Google,US,1528,3.0,15.0,6.0,254.7,1048576,2026-12-28T01:26:23Z
-27,Qwen3.8 Max Prime,qwen/qwen3.8-max-prime,Alibaba Qwen,CN,1487,4.0,12.0,6.0,247.8,1000000,2026-12-28T01:26:23Z
-28,Claude Sonnet 4.6,anthropic/claude-sonnet-4.6,Anthropic,US,1458,3.0,15.0,6.0,243.0,1000000,2026-12-28T01:26:23Z
-29,Gemini 4 Carbon,google/gemini-4-carbon,Google,US,1539,4.0,20.0,8.0,192.4,1048576,2026-12-28T01:26:23Z
-30,Gemini 4 Argon,google/gemini-4-argon,Google,US,1531,4.0,20.0,8.0,191.4,1048576,2026-12-28T01:26:23Z
-31,Claude Opus 5.5,anthropic/claude-opus-5.5,Anthropic,US,1510,4.0,20.0,8.0,188.8,1000000,2026-12-28T01:26:23Z
-32,Claude Opus 5.6,anthropic/claude-opus-5.6,Anthropic,US,1468,4.0,20.0,8.0,183.5,1000000,2026-12-28T01:26:23Z
-33,Claude Opus 5,anthropic/claude-opus-5,Anthropic,US,1510,5.0,25.0,10.0,151.0,1000000,2026-12-28T01:26:23Z
-34,Claude Opus 4.6,anthropic/claude-opus-4.6,Anthropic,US,1502,5.0,25.0,10.0,150.2,1000000,2026-12-28T01:26:23Z
-35,Claude Opus 4.7,anthropic/claude-opus-4.7,Anthropic,US,1490,5.0,25.0,10.0,149.0,1000000,2026-12-28T01:26:23Z
-36,Claude Opus 4.8,anthropic/claude-opus-4.8,Anthropic,US,1462,5.0,25.0,10.0,146.2,1000000,2026-12-28T01:26:23Z
-37,GPT-5.5,openai/gpt-5.5,OpenAI,US,1471,5.0,30.0,11.25,130.8,1050000,2026-12-28T01:26:23Z
-38,Claude Fable 5.2,anthropic/claude-fable-5.2,Anthropic,US,1492,8.0,40.0,16.0,93.2,1000000,2026-12-28T01:26:23Z
-39,Claude Fable 5.1,anthropic/claude-fable-5.1,Anthropic,US,1492,10.0,50.0,20.0,74.6,1000000,2026-12-28T01:26:23Z
-40,Claude Fable 5,anthropic/claude-fable-5,Anthropic,US,1492,10.0,50.0,20.0,74.6,1000000,2026-12-28T01:26:23Z
+1,GLM 5.3 Flash,z-ai/glm-5.3-flash,Zhipu GLM,CN,1470,0.075,0.25,0.1187,12378.9,1048576,2026-12-28T02:59:43Z
+2,MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro,Xiaomi,CN,1492,0.435,0.87,0.5437,2743.9,1048576,2026-12-28T02:59:43Z
+3,GLM 5.3 FlashX Legal,z-ai/glm-5.3-flashx-legal,Zhipu GLM,CN,1470,0.37,1.25,0.59,2491.5,1048576,2026-12-28T02:59:43Z
+4,GLM 5.3 FlashX,z-ai/glm-5.3-flashx,Zhipu GLM,CN,1470,0.37,1.25,0.59,2491.5,1048576,2026-12-28T02:59:43Z
+5,Gemini 3 Flash Preview,google/gemini-3-flash-preview,Google,US,1466,0.5,3.0,1.125,1303.1,1048576,2026-12-28T02:59:43Z
+6,Gemini 3.7 Flash,google/gemini-3.7-flash,Google,US,1490,0.75,3.75,1.5,993.3,1048576,2026-12-28T02:59:43Z
+7,Gemini 3.6 Flash,google/gemini-3.6-flash,Google,US,1479,0.75,3.75,1.5,986.0,1048576,2026-12-28T02:59:43Z
+8,Gemini 3.8 Flash,google/gemini-3.8-flash,Google,US,1501,0.825,4.125,1.65,909.7,1048576,2026-12-28T02:59:43Z
+9,Muse Spark 1.2,meta/muse-spark-1.2,Meta,US,1484,1.25,4.25,2.0,742.0,1048576,2026-12-28T02:59:43Z
+10,Muse Spark 1.1,meta/muse-spark-1.1,Meta,US,1479,1.25,4.25,2.0,739.5,1048576,2026-12-28T02:59:43Z
+11,Muse Spark Open,meta/muse-spark-open,Meta,US,1475,1.25,4.25,2.0,737.5,1048576,2026-12-28T02:59:43Z
+12,Muse Spark 1.3,meta/muse-spark-1.3,Meta,US,1475,1.25,4.25,2.0,737.5,1048576,2026-12-28T02:59:43Z
+13,Qwen3.7 Max,qwen/qwen3.7-max,Alibaba Qwen,CN,1474,1.475,4.425,2.2125,666.2,1000000,2026-12-28T02:59:43Z
+14,Gemini 4 Hydrogen,google/gemini-4-hydrogen,Google,US,1506,1.5,7.5,3.0,502.0,1048576,2026-12-28T02:59:43Z
+15,Gemini Helium Latest,~google/gemini-helium-latest,Google,US,1504,1.5,7.5,3.0,501.3,1048576,2026-12-28T02:59:43Z
+16,Gemini Helium,google/gemini-helium,Google,US,1504,1.5,7.5,3.0,501.3,1048576,2026-12-28T02:59:43Z
+17,Qwen3.8 Max (0902),qwen/qwen3.8-max-0902,Alibaba Qwen,CN,1487,2.0,6.0,3.0,495.7,1000000,2026-12-28T02:59:43Z
+18,GLM 5.1,z-ai/glm-5.1,Zhipu GLM,CN,1463,1.95,6.2,3.0125,485.6,204800,2026-12-28T02:59:43Z
+19,Gemini 3.5 Flash,google/gemini-3.5-flash,Google,US,1483,1.5,9.0,3.375,439.4,1048576,2026-12-28T02:59:43Z
+20,Claude Sonnet 5.5,anthropic/claude-sonnet-5.5,Anthropic,US,1470,2.0,10.0,4.0,367.5,1000000,2026-12-28T02:59:43Z
+21,Claude Sonnet 5,anthropic/claude-sonnet-5,Anthropic,US,1470,2.0,10.0,4.0,367.5,1000000,2026-12-28T02:59:43Z
+22,Claude Sonnet 5.6,anthropic/claude-sonnet-5.6,Anthropic,US,1458,2.0,10.0,4.0,364.5,1000000,2026-12-28T02:59:43Z
+23,Gemini 3.1 Pro Preview Custom Tools,google/gemini-3.1-pro-preview-customtools,Google,US,1480,2.0,12.0,4.5,328.9,1048576,2026-12-28T02:59:43Z
+24,Gemini 3.1 Pro Preview,google/gemini-3.1-pro-preview,Google,US,1480,2.0,12.0,4.5,328.9,1048576,2026-12-28T02:59:43Z
+25,GPT-5.4,openai/gpt-5.4,OpenAI,US,1469,2.5,15.0,5.625,261.2,1050000,2026-12-28T02:59:43Z
+26,Gemini 4 Neon,google/gemini-4-neon,Google,US,1528,3.0,15.0,6.0,254.7,1048576,2026-12-28T02:59:43Z
+27,Qwen3.8 Max Prime,qwen/qwen3.8-max-prime,Alibaba Qwen,CN,1487,4.0,12.0,6.0,247.8,1000000,2026-12-28T02:59:43Z
+28,Claude Sonnet 4.6,anthropic/claude-sonnet-4.6,Anthropic,US,1458,3.0,15.0,6.0,243.0,1000000,2026-12-28T02:59:43Z
+29,Gemini 4 Carbon,google/gemini-4-carbon,Google,US,1539,4.0,20.0,8.0,192.4,1048576,2026-12-28T02:59:43Z
+30,Gemini 4 Argon,google/gemini-4-argon,Google,US,1531,4.0,20.0,8.0,191.4,1048576,2026-12-28T02:59:43Z
+31,Claude Opus 5.5,anthropic/claude-opus-5.5,Anthropic,US,1510,4.0,20.0,8.0,188.8,1000000,2026-12-28T02:59:43Z
+32,Claude Opus 5.6,anthropic/claude-opus-5.6,Anthropic,US,1468,4.0,20.0,8.0,183.5,1000000,2026-12-28T02:59:43Z
+33,Claude Opus 5,anthropic/claude-opus-5,Anthropic,US,1510,5.0,25.0,10.0,151.0,1000000,2026-12-28T02:59:43Z
+34,Claude Opus 4.6,anthropic/claude-opus-4.6,Anthropic,US,1502,5.0,25.0,10.0,150.2,1000000,2026-12-28T02:59:43Z
+35,Claude Opus 4.7,anthropic/claude-opus-4.7,Anthropic,US,1490,5.0,25.0,10.0,149.0,1000000,2026-12-28T02:59:43Z
+36,Claude Opus 4.8,anthropic/claude-opus-4.8,Anthropic,US,1462,5.0,25.0,10.0,146.2,1000000,2026-12-28T02:59:43Z
+37,GPT-5.5,openai/gpt-5.5,OpenAI,US,1471,5.0,30.0,11.25,130.8,1050000,2026-12-28T02:59:43Z
+38,Claude Fable 5.2,anthropic/claude-fable-5.2,Anthropic,US,1492,8.0,40.0,16.0,93.2,1000000,2026-12-28T02:59:43Z
+39,Claude Fable 5.1,anthropic/claude-fable-5.1,Anthropic,US,1492,10.0,50.0,20.0,74.6,1000000,2026-12-28T02:59:43Z
+40,Claude Fable 5,anthropic/claude-fable-5,Anthropic,US,1492,10.0,50.0,20.0,74.6,1000000,2026-12-28T02:59:43Z
