@@ -1,28 +1,28 @@
 {
-  "verifiedDate": "2026-12-28",
+  "verifiedDate": "2026-12-29",
   "count": 36,
   "deals": [
     {
       "id": "openai-codex-holiday-resets",
       "category": "ai_student_cloud",
-      "vendor": "OpenAI ChatGPT & Codex — Rolling Dec 25–27+ Holiday Quota Resets",
+      "vendor": "OpenAI ChatGPT & Codex — Rolling Dec 25–28 Holiday Quota Resets",
       "statusType": "urgent",
       "claimType": "paid_deal",
-      "priceOrValue": "Back-to-Back Full Shared Token Pool Resets (Plus, Pro & Codex)",
-      "specsOrScope": "Auto-applied globally (15–30m rollout lag) · Check Codex app Settings > Usage & billing or CLI /status",
+      "priceOrValue": "3 Consecutive Full Shared Token Pool Resets (Plus, Pro & Codex)",
+      "specsOrScope": "Dec 25, 26 & 28 UTC global resets (15–30m lag) · Verify via Settings > Usage & billing or CLI /status",
       "officialUrl": "https://chatgpt.com/pricing/",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "subq-savant-1-5-launch-promo",
       "category": "ai_student_cloud",
-      "vendor": "SubQ Savant 1.5 — 50% Off 4M-Context API ($0.05/$0.25 · Zero Long-Ctx Fee)",
-      "statusType": "urgent",
+      "vendor": "SubQ Savant 1.5 — Flat $0.10/$0.50 4M-Context API ($0.05/$0.25 OpenRouter)",
+      "statusType": "active",
       "claimType": "paid_deal",
-      "priceOrValue": "$0.05/$0.25 per 1M Promo (Reg. $0.10/$0.50 · $0.005 Cache · 4M Ctx)",
-      "specsOrScope": "Live on OpenRouter (subquadratic/subq-savant-1.5) & subq.ai thru Dec 27 11:59pm PST (Dec 28 15:59 CST)",
+      "priceOrValue": "$0.05/$0.25 OpenRouter Live · $0.10/$0.50 SubQ Flat (Zero >300K Fee)",
+      "specsOrScope": "Live on OpenRouter (subquadratic/subq-savant-1.5) & subq.ai · 4M context with zero long-context surcharge",
       "officialUrl": "https://subq.ai/pricing",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "google-vids-25-free-videos",
@@ -55,7 +55,7 @@
       "priceOrValue": "100% Free Full Gemini Quota Refresh (Weekly Reset Schedule Unchanged)",
       "specsOrScope": "Auto-applied in Antigravity (Santa hat icon top-left) · Keeps original weekly refresh timer intact · No extra payment",
       "officialUrl": "https://antigravity.google/",
-      "verifiedDate": "2026-12-25"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "openai-skydive-holiday-promo",
@@ -110,7 +110,7 @@
       "priceOrValue": "$0 / 1M Input & Output (20 RPM · 50 RPD Free / 1,000 RPD Funded)",
       "specsOrScope": "14 :free endpoints + openrouter/free router (incl. intellect-4:free, nemotron-3.5-super-vl:free, gemma-4-31b-it:free, glm-5.3:free)",
       "officialUrl": "https://openrouter.ai/collections/free-models",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "prime-intellect-intellect-4-free",
@@ -176,7 +176,7 @@
       "priceOrValue": "$0 / Month Forever (4 ARM Cores · 24 GB RAM · 200 GB)",
       "specsOrScope": "Up to 4 Ampere A1 OCPU + 24 GB RAM + 10 TB/mo outbound · Card check ($0 charged)",
       "officialUrl": "https://www.oracle.com/cloud/free/",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "reelpenny-free-1usd-avatar-api",
@@ -231,7 +231,7 @@
       "priceOrValue": "$0 for 12 Months ($239.88 value)",
       "specsOrScope": "Gemini advanced limits + 5 TB Google One storage (SheerID 18+)",
       "officialUrl": "https://gemini.google/students/",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "gemini-38-flash-intro",
@@ -242,7 +242,7 @@
       "priceOrValue": "50% Off Intro Token Rate ($0.75 / $3.75)",
       "specsOrScope": "1M context API · Doubles to $1.50 / $7.50 on Jan 1, 2027",
       "officialUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "elevenlabs-student-grants",
@@ -275,7 +275,7 @@
       "priceOrValue": "$30 / Month Free Credits ($360/yr)",
       "specsOrScope": "Starter plan serverless GPUs/sandboxes (+up to $10k academic)",
       "officialUrl": "https://modal.com/pricing",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "gcp-azure-credits",
@@ -341,7 +341,7 @@
       "priceOrValue": "$10.24 – $13.59 / Year Recurring",
       "specsOrScope": "1–2 vCPU · 1 GB RAM · Los Angeles / St. Louis SSD · Alipay & PayPal",
       "officialUrl": "https://cloudcone.com/",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "netcup-advent-2026",
@@ -352,7 +352,7 @@
       "priceOrValue": "VPS 1000 ~€14.50/mo · RS 1000 EPYC ~€21.73/mo (+€5 Voucher)",
       "specsOrScope": "4 Dedicated AMD EPYC Cores · 8 GB RAM · 128–256 GB NVMe (EU & US)",
       "officialUrl": "https://www.netcup.com/en/deals",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "hostinger-hetzner-runpod",
@@ -363,7 +363,7 @@
       "priceOrValue": "Hetzner €5.49/mo · Hostinger ~$5.99/mo · RunPod H100 $2.89/hr",
       "specsOrScope": "Production cloud VMs (4GB+ NVMe) & per-second L40S/A100/H100 GPUs",
       "officialUrl": "https://www.hetzner.com/cloud/",
-      "verifiedDate": "2026-12-28"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "radar-free-for-dev",

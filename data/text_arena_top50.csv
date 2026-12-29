@@ -28,15 +28,15 @@
 27,Gemini 3.6 Flash (High),Google,US,Proprietary,False,1479,4,34945
 28,Muse Spark 1.1,Meta,US,Proprietary,False,1479,4,44968
 29,Gemini 3.5 Flash (Medium),Google,US,Proprietary,False,1478,4,45785
-30,GLM-5.3 (Max),Zai,INTL,MIT,True,1477,4,44463
+30,GLM-5.3 (Max),Zhipu GLM,CN,MIT,True,1477,4,44463
 31,Kimi K3 (Max),Moonshot AI,CN,Kimi K3 license,True,1475,4,53579
 32,Muse Spark,Meta,US,Proprietary,False,1475,6,13915
 33,Qwen3.7-Max-Preview,Alibaba Qwen,CN,Proprietary,False,1474,10,3877
 34,GPT-5.5 (High),OpenAI,US,Proprietary,False,1471,4,67610
 35,Qwen3.5-Max-Preview,Alibaba Qwen,CN,Proprietary,False,1471,5,22276
-36,GLM-5.3-Flash,Zai,INTL,MIT,True,1470,4,79285
+36,GLM-5.3-Flash,Zhipu GLM,CN,MIT,True,1470,4,79285
 37,Claude Sonnet 5.5 (xHigh),Anthropic,US,Proprietary,False,1470,5,23734
-38,GLM-5.2 (Max),Zai,INTL,MIT,True,1470,4,53469
+38,GLM-5.2 (Max),Zhipu GLM,CN,MIT,True,1470,4,53469
 39,GPT-5.4 (High),OpenAI,US,Proprietary,False,1469,4,63579
 40,Claude Opus 5.6 (Medium),Anthropic,US,Proprietary,False,1468,12,3081
 41,ERNIE 5.1,Baidu,CN,Proprietary,False,1468,4,38739
@@ -44,7 +44,7 @@
 43,Gemini 3 Flash,Google,US,Proprietary,False,1466,4,31049
 44,Muse Ember 1.0 (Max),Meta,US,Proprietary,False,1466,6,15537
 45,MiMo-V2.5-Pro,Xiaomi,CN,MIT,True,1464,4,75964
-46,GLM-5.1,Zai,INTL,MIT,True,1463,4,66314
+46,GLM-5.1,Zhipu GLM,CN,MIT,True,1463,4,66314
 47,Claude Opus 4.8 (High),Anthropic,US,Proprietary,False,1462,4,62508
 48,Kimi K3.2 Flash (Max),Moonshot AI,CN,Proprietary,False,1460,13,2414
 49,Claude Sonnet 5.6 (Medium),Anthropic,US,Proprietary,False,1458,12,3078

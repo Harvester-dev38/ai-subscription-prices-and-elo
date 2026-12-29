@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-28T06:31:38Z",
+  "last_verified_utc": "2026-12-29T01:27:12Z",
   "supported_languages": [
     "en",
     "zh",
@@ -13,6 +13,8 @@
   ],
   "key_directories": {
     "live_deals_homepage": "https://aifrontierdb.com/",
+    "jan_2027_api_migrator": "https://aifrontierdb.com/migrate/",
+    "jan_2027_api_migrator_eval_api": "https://aifrontierdb.com/api/migrate-eval/",
     "ai_subscription_advisor": "https://aifrontierdb.com/advisor/",
     "ai_subscription_advisor_api": "https://aifrontierdb.com/api/advisor/",
     "global_llm_leaderboard": "https://aifrontierdb.com/leaderboard/",
@@ -30,7 +32,7 @@
   },
   "editorial_policy": "Every model specification, regional AI subscription price, API token rate, zero-cost AI perk, cost-value tool benchmark, and VPS/GPU promotion is cross-verified directly against official primary vendor documentation. Maintained by the engineering studio behind ClearPix AI (clearpixai.com) and ReelPenny (reelpenny.com).",
   "contact": "qilong16475@gmail.com",
-  "directory_benchmarked_tools_count": 10,
+  "directory_benchmarked_tools_count": 30,
   "directory_top_benchmarks": [
     {
       "rank": 1,
@@ -56,7 +58,7 @@
       "rank": 4,
       "name": "OpenRouter",
       "category": "Multi-LLM Gateway",
-      "unit_cost": "14 live :free endpoints + openrouter/free (no card)"
+      "unit_cost": "14 live :free endpoints + openrouter/free across 491 models (no card)"
     },
     {
       "rank": 5,
@@ -109,6 +111,26 @@
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "mistral-5-flash",
+      "name": "Mistral 5 Flash & Nano (NemoChonk-422B / 95B MoE)",
+      "lab": "Mistral AI",
+      "release_date": "2026-12-17",
+      "access": "Live Public API (OpenRouter & Mistral Platform) + Open-Weight Preview",
+      "pricing": "OpenRouter $0.084/$0.24 ($0.01 cache) vs Mistral Official $0.21/$0.60 · Nano $0.042/$0.12 OR ($0.105/$0.30 Official)",
+      "benchmarks": "422.1B total / ~24B active MoE (92 layers), 1M context, 262K max output, native text+image->text",
+      "url": "https://aifrontierdb.com/models/mistral-5-flash/"
+    },
+    {
+      "slug": "deepseek-v4-1-flash-gguf-vram",
+      "name": "DeepSeek-V4.1-Flash-1214 GSQ-RCO GGUF (Single 12 GB GPU)",
+      "lab": "DeepSeek / ISTA-DASLab",
+      "release_date": "2026-12-22",
+      "access": "MIT Open Weights on Hugging Face (2.72M+ downloads, #21 Trending)",
+      "pricing": "$0 Local MIT GGUF (IQ1_S 103.84 GB / IQ1_M 121.04 GB / IQ2_XXS 138.81 GB + 110.60 GB SSD Engram)",
+      "benchmarks": "IQ1_M 94.00 avg (100.2% of FP8/FP4 base: 99.17 AIME25, 91.58 GPQA-D, 91.24 LCB v6) on 12 GB GPU via Strata",
+      "url": "https://aifrontierdb.com/models/deepseek-v4-1-flash-gguf-vram/"
+    },
     {
       "slug": "subq-savant-1-5",
       "name": "SubQ Savant 1.5 (4M Context Sparse Attention)",
@@ -298,8 +320,8 @@
       "url": "https://aifrontierdb.com/models/gpt-6-3-astra/"
     }
   ],
-  "fx_reference_utc": "2026-12-28T00:02:31Z",
-  "fx_usd_to_cny": 6.6857,
+  "fx_reference_utc": "2026-12-29T00:02:31Z",
+  "fx_usd_to_cny": 6.6916,
   "regional_subscription_lowest_prices": [
     {
       "plan": "ChatGPT Go",
@@ -315,8 +337,8 @@
       "us_usd": 20.0,
       "cheapest_region": "Philippines",
       "local_price": "PHP 982.14 ex-VAT (PHP 999 incl. 12% VAT)",
-      "usd_equiv": 15.32,
-      "savings_pct": 23,
+      "usd_equiv": 15.26,
+      "savings_pct": 24,
       "source": "https://chatgpt.com/pricing/"
     },
     {
@@ -324,8 +346,8 @@
       "us_usd": 200.0,
       "cheapest_region": "Philippines",
       "local_price": "PHP 8,919.64 ex-VAT (PHP 9,990 incl. VAT)",
-      "usd_equiv": 139.11,
-      "savings_pct": 30,
+      "usd_equiv": 138.61,
+      "savings_pct": 31,
       "source": "https://chatgpt.com/pricing/"
     },
     {
@@ -342,7 +364,7 @@
       "us_usd": 100.0,
       "cheapest_region": "New Zealand (ex-GST)",
       "local_price": "NZD 173.91",
-      "usd_equiv": 93.76,
+      "usd_equiv": 93.52,
       "savings_pct": 6,
       "source": "https://claude.com/pricing"
     },
@@ -351,7 +373,7 @@
       "us_usd": 4.99,
       "cheapest_region": "Bolivia",
       "local_price": "BOB 34.99",
-      "usd_equiv": 3.0,
+      "usd_equiv": 2.99,
       "savings_pct": 40,
       "source": "https://one.google.com/about/google-ai-plans/"
     },
@@ -360,7 +382,7 @@
       "us_usd": 19.99,
       "cheapest_region": "Bolivia (Students: $0 for 12 mo until Dec 31)",
       "local_price": "BOB 139.99",
-      "usd_equiv": 11.99,
+      "usd_equiv": 11.97,
       "savings_pct": 40,
       "source": "https://one.google.com/about/google-ai-plans/"
     },
@@ -378,7 +400,7 @@
       "us_usd": 30.0,
       "cheapest_region": "Canada (iOS Store)",
       "local_price": "CAD 41.99",
-      "usd_equiv": 29.27,
+      "usd_equiv": 29.26,
       "savings_pct": 2,
       "source": "https://grok.com/"
     }
@@ -559,19 +581,35 @@
       "cached": 2.0,
       "output": 200.0,
       "source": "https://platform.openai.com/docs/pricing"
+    },
+    {
+      "provider": "Mistral AI (OpenRouter)",
+      "model": "Mistral 5 Flash ($0.21/$0.60 Official)",
+      "input": 0.084,
+      "cached": 0.01,
+      "output": 0.24,
+      "source": "https://openrouter.ai/mistralai/mistral-5-flash"
+    },
+    {
+      "provider": "Mistral AI (OpenRouter)",
+      "model": "Mistral 5 Nano ($0.105/$0.30 Official)",
+      "input": 0.042,
+      "cached": 0.005,
+      "output": 0.12,
+      "source": "https://openrouter.ai/mistralai/mistral-5-nano"
     }
   ],
   "urgent_dec_2026_perks_and_vps": [
     {
       "vendor": "OpenAI ChatGPT & Codex Holiday Quota Resets",
-      "offer": "Three consecutive rolling holiday resets (Dec 25-27, 4pm PST) on Plus/Pro & Codex shared pools; check via Settings > Usage or CLI /status",
-      "status": "Active Dec 25-27+",
+      "offer": "3 consecutive rolling holiday resets (Dec 25, 26 & 28 UTC) on Plus/Pro & Codex shared pools; verify via Settings > Usage or CLI /status",
+      "status": "Verified Dec 25-28",
       "official_url": "https://chatgpt.com/pricing/"
     },
     {
-      "vendor": "SubQ Savant 1.5 Launch 50% Promo",
-      "offer": "50% off 4M-context API ($0.05/$0.25 per 1M, $0.005 cache; reg. $0.10/$0.50 flat with zero >300K surcharge)",
-      "deadline": "2026-12-27T23:59-08:00",
+      "vendor": "SubQ Savant 1.5 Flat 4M-Context API",
+      "offer": "$0.05/$0.25 ($0.005 cache) live on OpenRouter Dec 29; $0.10/$0.50 flat at subq.ai with zero >300K surcharge",
+      "status": "Active",
       "official_url": "https://subq.ai/pricing",
       "source_post": "https://openrouter.ai/subquadratic/subq-savant-1.5"
     },
@@ -646,7 +684,7 @@
     },
     {
       "vendor": "OpenRouter Free Models",
-      "offer": "14 live :free endpoints + openrouter/free router across 496 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
+      "offer": "14 live :free endpoints + openrouter/free router across 491 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
       "status": "Active daily",
       "official_url": "https://openrouter.ai/collections/free-models",
       "source_post": "https://x.com/lwssfxhj/status/2132909482665705648"

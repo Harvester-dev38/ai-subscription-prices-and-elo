@@ -1,9 +1,9 @@
 # AI Subscription Prices, Verified Perks & LLM Elo-per-Dollar Radar (2026)
 
-> **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 496 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
+> **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 491 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
 
 **Language**: **English** | [简体中文 (中文完整版)](README.zh-CN.md)  
-**Last Auto-Audit (UTC)**: `2026-12-28T06:31:38Z` (`2026-12-28`) · **Live FX**: `1 USD = 6.6857 CNY`
+**Last Auto-Audit (UTC)**: `2026-12-29T01:27:12Z` (`2026-12-29`) · **Live FX**: `1 USD = 6.6916 CNY`
 
 ### Interactive Web Tools (Free, No Login Required)
 
@@ -17,12 +17,11 @@
 
 ---
 
-## 1. Urgent Official Holiday Perks & Closing Deadlines (2026-12-28)
+## 1. Urgent Official Holiday Perks & Closing Deadlines (2026-12-29)
 
 | Vendor / Program | Verified Benefit | Eligibility & Deadline | Primary Source |
 | :--- | :--- | :--- | :--- |
-| **OpenAI ChatGPT & Codex — Rolling Dec 25–27+ Holiday Quota Resets** | Back-to-Back Full Shared Token Pool Resets (Plus, Pro & Codex) | Auto-applied globally (15–30m rollout lag) · Check Codex app Settings > Usage & billing or CLI /status | [Official](https://chatgpt.com/pricing/) |
-| **SubQ Savant 1.5 — 50% Off 4M-Context API ($0.05/$0.25 · Zero Long-Ctx Fee)** | $0.05/$0.25 per 1M Promo (Reg. $0.10/$0.50 · $0.005 Cache · 4M Ctx) | Live on OpenRouter (subquadratic/subq-savant-1.5) & subq.ai thru Dec 27 11:59pm PST (Dec 28 15:59 CST) | [Official](https://subq.ai/pricing) |
+| **OpenAI ChatGPT & Codex — Rolling Dec 25–28 Holiday Quota Resets** | 3 Consecutive Full Shared Token Pool Resets (Plus, Pro & Codex) | Dec 25, 26 & 28 UTC global resets (15–30m lag) · Verify via Settings > Usage & billing or CLI /status | [Official](https://chatgpt.com/pricing/) |
 | **Google Vids — 25 Free AI Videos (Omni 2.1 Flash & Lyria 3.5)** | $0 for Up to 25 AI Videos (Up from 4/mo · Ends Jan 31, 2027) | All personal Google & Workspace accounts at vids.new · Templates, personal avatars, captions & music | [Official](https://vids.new) |
 | **xAI Grok Bot — 2× Doubled Weekly Limits (Individual Plans)** | 2× Weekly Usage Pool Through Jan 4, 2027 (+2 Free Weeks US Referral) | Premium ($30) / Super ($100) / Ultra ($200) individual plans (Plus $8 excludes Grok Bot) · Ends Jan 4, 2027 | [Official](https://grok.com/product/bot) |
 | **Google Antigravity — Christmas Free Gemini Quota Reset ("Holiday Reset, On Us")** | 100% Free Full Gemini Quota Refresh (Weekly Reset Schedule Unchanged) | Auto-applied in Antigravity (Santa hat icon top-left) · Keeps original weekly refresh timer intact · No extra payment | [Official](https://antigravity.google/) |
@@ -58,20 +57,20 @@
 | Official Plan | US Retail | Lowest Official Country | Local Price | USD Equiv. | vs. US | Official Link |
 | :--- | :---: | :--- | :--- | :---: | :---: | :--- |
 | **ChatGPT Go** | $8.00 | Egypt (`EG`) | `EGP 192.98` | **$3.58** | **-55%** | [Pricing](https://chatgpt.com/pricing/) |
-| **ChatGPT Plus** | $20.00 | Philippines (`PH`) | `₱982.14 (₱999 incl. VAT)` | **$15.32** | **-23%** | [Pricing](https://chatgpt.com/pricing/) |
-| **ChatGPT Pro 100** | $100.00 | Mexico (`MX`) | `MX$1,700` | **$85.59** | **-14%** | [Pricing](https://chatgpt.com/pricing/) |
-| **ChatGPT Pro 200** | $200.00 | Philippines (`PH`) | `₱8,919.64 (₱9,990 incl. VAT)` | **$139.11** | **-30%** | [Pricing](https://chatgpt.com/pricing/) |
-| **ChatGPT Pro 500** | $500.00 | Chile (`CL`) | `CLP 428,563` | **$422.83** | **-15%** | [Pricing](https://chatgpt.com/pricing/) |
+| **ChatGPT Plus** | $20.00 | Philippines (`PH`) | `₱982.14 (₱999 incl. VAT)` | **$15.26** | **-24%** | [Pricing](https://chatgpt.com/pricing/) |
+| **ChatGPT Pro 100** | $100.00 | Mexico (`MX`) | `MX$1,700` | **$85.38** | **-15%** | [Pricing](https://chatgpt.com/pricing/) |
+| **ChatGPT Pro 200** | $200.00 | Philippines (`PH`) | `₱8,919.64 (₱9,990 incl. VAT)` | **$138.61** | **-31%** | [Pricing](https://chatgpt.com/pricing/) |
+| **ChatGPT Pro 500** | $500.00 | Chile (`CL`) | `CLP 428,563` | **$422.21** | **-16%** | [Pricing](https://chatgpt.com/pricing/) |
 | **Claude Pro** | $20.00 | Pakistan (`PK`) | `PKR 4,900` | **$17.71** | **-11%** | [Pricing](https://claude.com/pricing) |
-| **Claude Pro Annual** | $200.00 | Egypt (`EG`) | `EGP 9,999.99 / yr` | **$185.59** | **-7%** | [Pricing](https://claude.com/pricing) |
-| **Claude Max ($100 · incl. $100 API)** | $100.00 | New Zealand (`NZ`) | `NZ$173.91` | **$93.76** | **-6%** | [Pricing](https://claude.com/pricing) |
-| **Claude Ultra / Max 20x ($200 · incl. $200 API)** | $200.00 | New Zealand (`NZ`) | `NZ$347.83` | **$187.52** | **-6%** | [Pricing](https://claude.com/pricing) |
+| **Claude Pro Annual** | $200.00 | Egypt (`EG`) | `EGP 9,999.99 / yr` | **$185.60** | **-7%** | [Pricing](https://claude.com/pricing) |
+| **Claude Max ($100 · incl. $100 API)** | $100.00 | New Zealand (`NZ`) | `NZ$173.91` | **$93.52** | **-6%** | [Pricing](https://claude.com/pricing) |
+| **Claude Ultra / Max 20x ($200 · incl. $200 API)** | $200.00 | New Zealand (`NZ`) | `NZ$347.83` | **$187.04** | **-6%** | [Pricing](https://claude.com/pricing) |
 | **Google AI Plus** | $4.99 | Bolivia (`BO`) | `BOB 34.99` | **$3.00** | **-40%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
-| **Google AI Pro (+5TB)** | $19.99 | Bolivia (`BO`) | `BOB 139.99` | **$11.99** | **-40%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
-| **Google AI Ultra 5x** | $99.99 | Bangladesh (`BD`) | `BDT 8,100` | **$64.70** | **-35%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
-| **Google AI Ultra 20x (+20–30TB)** | $199.99 | Bolivia (`BO`) | `BOB 1,399.99` | **$119.96** | **-40%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
+| **Google AI Pro (+5TB)** | $19.99 | Bolivia (`BO`) | `BOB 139.99` | **$11.97** | **-40%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
+| **Google AI Ultra 5x** | $99.99 | Bangladesh (`BD`) | `BDT 8,100` | **$64.59** | **-35%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
+| **Google AI Ultra 20x (+20–30TB)** | $199.99 | Bolivia (`BO`) | `BOB 1,399.99` | **$119.74** | **-40%** | [Pricing](https://one.google.com/about/google-ai-plans/) |
 | **Grok Plus (X Sub)** | $8.00 | United States (`US`) | `$8.00 ($80/yr)` | **$8.00** | US Base | [Pricing](https://grok.com/) |
-| **Grok Premium (4x · Grok Bot + X Premium+)** | $30.00 | Canada (`CA`) | `CA$41.99` | **$29.27** | **-2%** | [Pricing](https://grok.com/) |
+| **Grok Premium (4x · Grok Bot + X Premium+)** | $30.00 | Canada (`CA`) | `CA$41.99` | **$29.26** | **-2%** | [Pricing](https://grok.com/) |
 | **Grok Super (15x · Priority)** | $100.00 | United States (`US`) | `$100.00 ($1,000/yr)` | **$100.00** | US Base | [Pricing](https://grok.com/) |
 | **Grok Ultra (50x · Frontier)** | $200.00 | United States (`US`) | `$200.00 ($2,000/yr)` | **$200.00** | US Base | [Pricing](https://grok.com/) |
 
@@ -83,21 +82,21 @@
 
 | Rank | Model | Lab | Blind Elo | In / Out ($/1M) | 3:1 Blended | **Elo per $** | Context |
 | :-: | :--- | :--- | :-: | :---: | :---: | :-: | :-: |
-| #1 | **GLM 5.3 Flash** | Zhipu GLM | 1470 | `$0.075` / `$0.250` | `$0.1187` | **12,379 Elo/$** | 1M |
-| #2 | **MiMo-V2.6-Pro** | Xiaomi | 1492 | `$0.435` / `$0.870` | `$0.5437` | **2,744 Elo/$** | 1M |
-| #3 | **GLM 5.3 FlashX Legal** | Zhipu GLM | 1470 | `$0.370` / `$1.250` | `$0.5900` | **2,492 Elo/$** | 1M |
-| #4 | **GLM 5.3 FlashX** | Zhipu GLM | 1470 | `$0.370` / `$1.250` | `$0.5900` | **2,492 Elo/$** | 1M |
-| #5 | **Gemini 3 Flash Preview** | Google | 1466 | `$0.500` / `$3.000` | `$1.1250` | **1,303 Elo/$** | 1M |
-| #6 | **Gemini 3.7 Flash** | Google | 1490 | `$0.750` / `$3.750` | `$1.5000` | **993 Elo/$** | 1M |
-| #7 | **Gemini 3.6 Flash** | Google | 1479 | `$0.750` / `$3.750` | `$1.5000` | **986 Elo/$** | 1M |
-| #8 | **Gemini 3.8 Flash** | Google | 1501 | `$0.825` / `$4.125` | `$1.6500` | **910 Elo/$** | 1M |
-| #9 | **Muse Spark 1.2** | Meta | 1484 | `$1.250` / `$4.250` | `$2.0000` | **742 Elo/$** | 1M |
-| #10 | **Muse Spark 1.1** | Meta | 1479 | `$1.250` / `$4.250` | `$2.0000` | **740 Elo/$** | 1M |
-| #11 | **Muse Spark Open** | Meta | 1475 | `$1.250` / `$4.250` | `$2.0000` | **738 Elo/$** | 1M |
-| #12 | **Muse Spark 1.3** | Meta | 1475 | `$1.250` / `$4.250` | `$2.0000` | **738 Elo/$** | 1M |
-| #13 | **Qwen3.7 Max** | Alibaba Qwen | 1474 | `$1.475` / `$4.425` | `$2.2125` | **666 Elo/$** | 1M |
-| #14 | **Gemini 4 Hydrogen** | Google | 1506 | `$1.500` / `$7.500` | `$3.0000` | **502 Elo/$** | 1M |
-| #15 | **Gemini Helium Latest** | Google | 1504 | `$1.500` / `$7.500` | `$3.0000` | **501 Elo/$** | 1M |
+| #1 | **GLM 5.3 Flash (batch)** | Zhipu GLM | 1470 | `$0.023` / `$0.068` | `$0.0343` | **42,920 Elo/$** | 1M |
+| #2 | **Gemma 4 26B A4B  (TEE)** | Google | 1435 | `$0.032` / `$0.117` | `$0.0533` | **26,948 Elo/$** | 262K |
+| #3 | **Gemma 4 31B** | Google | 1443 | `$0.080` / `$0.133` | `$0.0932` | **15,474 Elo/$** | 262K |
+| #4 | **MiMo-V2.6-Flash** | Xiaomi | 1451 | `$0.140` / `$0.280` | `$0.1750` | **8,291 Elo/$** | 1M |
+| #5 | **Qwen3.8 27B (TEE)** | Alibaba Qwen | 1443 | `$0.040` / `$1.250` | `$0.3425` | **4,213 Elo/$** | 262K |
+| #6 | **Qwen3.7 Plus (batch)** | Alibaba Qwen | 1454 | `$0.230` / `$0.920` | `$0.4025` | **3,612 Elo/$** | 262K |
+| #7 | **Gemini 3.5 Flash Lite (batch)** | Google | 1435 | `$0.150` / `$1.250` | `$0.4250` | **3,376 Elo/$** | 1M |
+| #8 | **Inkling Small (batch)** | Kuaishou Kling | 1443 | `$0.360` / `$0.960` | `$0.5100` | **2,829 Elo/$** | 524K |
+| #9 | **GLM 5.3 (batch)** | Zhipu GLM | 1477 | `$0.280` / `$1.249` | `$0.5223` | **2,828 Elo/$** | 1M |
+| #10 | **Kimi K3.2 Flash** | Moonshot AI | 1460 | `$0.300` / `$1.200` | `$0.5250` | **2,781 Elo/$** | 1M |
+| #11 | **MiMo-V2.6-Pro** | Xiaomi | 1492 | `$0.435` / `$0.870` | `$0.5437` | **2,744 Elo/$** | 1M |
+| #12 | **Gemini 3 Flash Preview (batch)** | Google | 1466 | `$0.250` / `$1.500` | `$0.5625` | **2,606 Elo/$** | 1M |
+| #13 | **MiMo-V2.6-Flash-MOPD** | Xiaomi | 1451 | `$0.500` / `$1.000` | `$0.6250` | **2,322 Elo/$** | 1M |
+| #14 | **Gemini 3.8 Flash (batch)** | Google | 1501 | `$0.375` / `$1.875` | `$0.7500` | **2,001 Elo/$** | 1M |
+| #15 | **Gemini 3.7 Flash (batch)** | Google | 1490 | `$0.375` / `$1.875` | `$0.7500` | **1,987 Elo/$** | 1M |
 
 ---
 
@@ -131,7 +130,7 @@
 | #7 | **Gemini Omni 1.1 Flash** | Google | **1489** (±11) | 3,714 |
 | #8 | **Wan 3.0** | Alibaba Qwen | **1484** (±10) | 3,430 |
 | #9 | **Dreamina Seedance 2.0 (720p)** | ByteDance | **1483** (±8) | 163,621 |
-| #10 | **SkyReels V4** | Skyreel | **1478** (±16) | 1,533 |
+| #10 | **SkyReels V4** | SkyReels (Kunlun) | **1478** (±16) | 1,533 |
 
 ---
 
@@ -153,7 +152,7 @@ curl -s https://aifrontierdb.com/openapi.json
 | File | Description |
 | :--- | :--- |
 | [`data/official_subscriptions.csv`](data/official_subscriptions.csv) | All 17 official AI subscription tiers with lowest audited country, USD & CNY equivalents |
-| [`data/elo_per_dollar.csv`](data/elo_per_dollar.csv) | All 40 tier-matched LLM Elo-per-Dollar rankings |
+| [`data/elo_per_dollar.csv`](data/elo_per_dollar.csv) | All 45 tier-matched LLM Elo-per-Dollar rankings |
 | [`data/text_arena_top50.csv`](data/text_arena_top50.csv) | Top 50 LMArena Text blind ratings with 95% confidence intervals |
 | [`data/image_to_video_arena.csv`](data/image_to_video_arena.csv) | Top 30 LMArena Image-to-Video blind ratings |
 | [`data/verified_perks.json`](data/verified_perks.json) | All 36 audited holiday offers, student grants, VPS deals & free GPU/API tiers |
