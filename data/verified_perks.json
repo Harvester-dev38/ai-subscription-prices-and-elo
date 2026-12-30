@@ -1,6 +1,6 @@
 {
-  "verifiedDate": "2026-12-29",
-  "count": 36,
+  "verifiedDate": "2026-12-30",
+  "count": 37,
   "deals": [
     {
       "id": "openai-codex-holiday-resets",
@@ -22,7 +22,7 @@
       "priceOrValue": "$0.05/$0.25 OpenRouter Live · $0.10/$0.50 SubQ Flat (Zero >300K Fee)",
       "specsOrScope": "Live on OpenRouter (subquadratic/subq-savant-1.5) & subq.ai · 4M context with zero long-context surcharge",
       "officialUrl": "https://subq.ai/pricing",
-      "verifiedDate": "2026-12-29"
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "google-vids-25-free-videos",
@@ -99,7 +99,7 @@
       "priceOrValue": "$1 Starter (Reg. $6/mo) · $11 Creator (Reg. $22/mo)",
       "specsOrScope": "Starter 30k credits or Creator 100k+ credits + Instant/Pro Voice Cloning + Commercial License · Ends Jan 12, 2027",
       "officialUrl": "https://elevenlabs.io/pricing",
-      "verifiedDate": "2026-12-27"
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "openrouter-free-models-2026",
@@ -110,7 +110,7 @@
       "priceOrValue": "$0 / 1M Input & Output (20 RPM · 50 RPD Free / 1,000 RPD Funded)",
       "specsOrScope": "14 :free endpoints + openrouter/free router (incl. intellect-4:free, nemotron-3.5-super-vl:free, gemma-4-31b-it:free, glm-5.3:free)",
       "officialUrl": "https://openrouter.ai/collections/free-models",
-      "verifiedDate": "2026-12-29"
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "prime-intellect-intellect-4-free",
@@ -231,7 +231,7 @@
       "priceOrValue": "$0 for 12 Months ($239.88 value)",
       "specsOrScope": "Gemini advanced limits + 5 TB Google One storage (SheerID 18+)",
       "officialUrl": "https://gemini.google/students/",
-      "verifiedDate": "2026-12-29"
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "gemini-38-flash-intro",
@@ -242,7 +242,18 @@
       "priceOrValue": "50% Off Intro Token Rate ($0.75 / $3.75)",
       "specsOrScope": "1M context API · Doubles to $1.50 / $7.50 on Jan 1, 2027",
       "officialUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "verifiedDate": "2026-12-29"
+      "verifiedDate": "2026-12-30"
+    },
+    {
+      "id": "bfl-flux-3-1-holiday-25off",
+      "category": "ai_student_cloud",
+      "vendor": "Black Forest Labs — FLUX 3.1 Image Fast & Quality (25% Off API)",
+      "statusType": "urgent",
+      "claimType": "paid_deal",
+      "priceOrValue": "25% Off Through Dec 31 (1K Fast $0.01125 · Quality $0.0225)",
+      "specsOrScope": "Official bfl.ai/pricing promo · FLUX 3.1 Fast ($0.01125 1K / $0.0825 4K) & Quality ($0.0225 1K / $0.21 4K) · Ends Dec 31, 2026",
+      "officialUrl": "https://bfl.ai/pricing",
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "elevenlabs-student-grants",

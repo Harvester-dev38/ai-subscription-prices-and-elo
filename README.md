@@ -3,7 +3,7 @@
 > **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 491 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
 
 **Language**: **English** | [简体中文 (中文完整版)](README.zh-CN.md)  
-**Last Auto-Audit (UTC)**: `2026-12-29T16:20:32Z` (`2026-12-29`) · **Live FX**: `1 USD = 6.6916 CNY`
+**Last Auto-Audit (UTC)**: `2026-12-30T01:07:35Z` (`2026-12-30`) · **Live FX**: `1 USD = 6.6822 CNY`
 
 ### Interactive Web Tools (Free, No Login Required)
 
@@ -12,12 +12,12 @@
 | **30-Second AI Plan Advisor + PNG Card** | Pick your country, monthly budget & student/no-card eligibility -> computes lowest official stack + downloadable PNG summary + Bot setup prompt | [Open AI Plan Advisor](https://aifrontierdb.com/advisor/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **11-Arena LLM & Elo-per-Dollar Board** | Live LMArena (CC BY 4.0) × OpenRouter rankings across Text, Coding, Vision, Video & Elo/\$ (CSV / PNG / JSON export) | [Open Elo/\$ Leaderboard](https://aifrontierdb.com/leaderboard/?tab=__value&utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **33-Region Official Subscription Matrix** | Compare official web/App Store local prices for ChatGPT Plus/Pro, Claude Pro/Max, Google AI Pro & Grok | [Compare All 33 Regions](https://aifrontierdb.com/subscriptions/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
-| **Active Perks, Student Grants & Free GPU** | All 36 verified holiday offers, student years & no-card free API/compute tiers | [Browse Verified Deals](https://aifrontierdb.com/deals/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
+| **Active Perks, Student Grants & Free GPU** | All 37 verified holiday offers, student years & no-card free API/compute tiers | [Browse Verified Deals](https://aifrontierdb.com/deals/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **16-Platform Live AI Outage Radar** | Real-time status monitor across OpenAI, Anthropic, Google, xAI, DeepSeek, OpenRouter & Hugging Face | [Open Status Radar](https://aifrontierdb.com/radar/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 
 ---
 
-## 1. Urgent Official Holiday Perks & Closing Deadlines (2026-12-29)
+## 1. Urgent Official Holiday Perks & Closing Deadlines (2026-12-30)
 
 | Vendor / Program | Verified Benefit | Eligibility & Deadline | Primary Source |
 | :--- | :--- | :--- | :--- |
@@ -30,10 +30,11 @@
 | **ElevenLabs Holiday Promo ($1 Starter · $11 Creator First Month)** | $1 Starter (Reg. $6/mo) · $11 Creator (Reg. $22/mo) | Starter 30k credits or Creator 100k+ credits + Instant/Pro Voice Cloning + Commercial License · Ends Jan 12, 2027 | [Official](https://elevenlabs.io/pricing) |
 | **Google AI Pro / Plus (Students)** | $0 for 12 Months ($239.88 value) | Gemini advanced limits + 5 TB Google One storage (SheerID 18+) | [Official](https://gemini.google/students/) |
 | **Google Gemini 3.8 Flash & Robotics ER 2 API** | 50% Off Intro Token Rate ($0.75 / $3.75) | 1M context API · Doubles to $1.50 / $7.50 on Jan 1, 2027 | [Official](https://ai.google.dev/gemini-api/docs/pricing) |
+| **Black Forest Labs — FLUX 3.1 Image Fast & Quality (25% Off API)** | 25% Off Through Dec 31 (1K Fast $0.01125 · Quality $0.0225) | Official bfl.ai/pricing promo · FLUX 3.1 Fast ($0.01125 1K / $0.0825 4K) & Quality ($0.0225 1K / $0.21 4K) · Ends Dec 31, 2026 | [Official](https://bfl.ai/pricing) |
 | **RackNerd (Holiday KVM VPS + Christmas Giveaway)** | $15.98 – $27.98 / Year (Locked Renewal) | 1–2.5 GB KVM VPS · SSD · 3TB+ BW · New ctrl panel (1-click Ollama/n8n/Coolify) | [Official](https://www.racknerd.com/) |
 
 <details>
-<summary><strong>Expand Top No-Card Free AI APIs & Compute Tiers (8 highlights — full 36 in data/verified_perks.json)</strong></summary>
+<summary><strong>Expand Top No-Card Free AI APIs & Compute Tiers (8 highlights — full 37 in data/verified_perks.json)</strong></summary>
 
 | Vendor / Platform | Free Allowance | Scope & Requirements | Primary Source |
 | :--- | :--- | :--- | :--- |
@@ -155,7 +156,7 @@ curl -s https://aifrontierdb.com/openapi.json
 | [`data/elo_per_dollar.csv`](data/elo_per_dollar.csv) | All 45 tier-matched LLM Elo-per-Dollar rankings |
 | [`data/text_arena_top50.csv`](data/text_arena_top50.csv) | Top 50 LMArena Text blind ratings with 95% confidence intervals |
 | [`data/image_to_video_arena.csv`](data/image_to_video_arena.csv) | Top 30 LMArena Image-to-Video blind ratings |
-| [`data/verified_perks.json`](data/verified_perks.json) | All 36 audited holiday offers, student grants, VPS deals & free GPU/API tiers |
+| [`data/verified_perks.json`](data/verified_perks.json) | All 37 audited holiday offers, student grants, VPS deals & free GPU/API tiers |
 | [`data/facts.json`](data/facts.json) | Full structured fact sheet & verified source manifest |
 
 ### Methodology & Disclaimer

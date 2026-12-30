@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-29T16:20:32Z",
+  "last_verified_utc": "2026-12-30T01:07:35Z",
   "supported_languages": [
     "en",
     "zh",
@@ -111,6 +111,26 @@
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "minicpm-o-5-5",
+      "name": "OpenBMB MiniCPM-o 5.5 (35B-A3B Full-Duplex Omni Agent)",
+      "lab": "OpenBMB / ModelBest",
+      "release_date": "2026-12-29",
+      "access": "Apache 2.0 Open Weights (HF & ModelScope) + ModelBest Duplex API",
+      "pricing": "$0 local Apache 2.0 (Q4_K_M 21.17 GB / AWQ-GPTQ 24.11 GB / LES 2.0 7.58 GiB)",
+      "benchmarks": "76.6 Omni-StreamingEval, 86.4 FDB v1.5, 60.0 FDB v3 (beats Gemini 4 Live 59.0), 0.88s P95 latency on M4 iPad",
+      "url": "https://aifrontierdb.com/models/minicpm-o-5-5/"
+    },
+    {
+      "slug": "flux-3-image-klein-comfy",
+      "name": "Black Forest Labs FLUX 3 Image Klein (ComfyUI & BFL API)",
+      "lab": "Black Forest Labs",
+      "release_date": "2026-10-14",
+      "access": "Open Weights (FLUX Kommunity License, 1.21M+ HF Downloads) + BFL API",
+      "pricing": "$0 local ComfyUI (NVFP4 5.28 GB / INT8 5.83 GB / BF16 11.10 GB) · BFL API $0.008–$0.036/img",
+      "benchmarks": "5.6B unified T2I + instruction editing + 10-ref composition + bounding-box layout, ~4s on RTX 5090 / <9s on RTX 4070",
+      "url": "https://aifrontierdb.com/models/flux-3-image-klein-comfy/"
+    },
     {
       "slug": "mistral-5-flash",
       "name": "Mistral 5 Flash & Nano (NemoChonk-422B / 95B MoE)",
@@ -320,8 +340,8 @@
       "url": "https://aifrontierdb.com/models/gpt-6-3-astra/"
     }
   ],
-  "fx_reference_utc": "2026-12-29T00:02:31Z",
-  "fx_usd_to_cny": 6.6916,
+  "fx_reference_utc": "2026-12-30T00:02:32Z",
+  "fx_usd_to_cny": 6.6822,
   "regional_subscription_lowest_prices": [
     {
       "plan": "ChatGPT Go",
@@ -607,8 +627,14 @@
       "official_url": "https://chatgpt.com/pricing/"
     },
     {
+      "vendor": "Black Forest Labs FLUX 3.1 Image Fast & Quality",
+      "offer": "25% off official API ($0.01125 1K Fast / $0.0225 1K Quality) thru Dec 31; FLUX 3 Image Klein stays $0.009/img 1K",
+      "deadline": "2026-12-31",
+      "official_url": "https://bfl.ai/pricing"
+    },
+    {
       "vendor": "SubQ Savant 1.5 Flat 4M-Context API",
-      "offer": "$0.05/$0.25 ($0.005 cache) live on OpenRouter Dec 29; $0.10/$0.50 flat at subq.ai with zero >300K surcharge",
+      "offer": "$0.05/$0.25 ($0.005 cache) live on OpenRouter Dec 30; $0.10/$0.50 flat at subq.ai with zero >300K surcharge",
       "status": "Active",
       "official_url": "https://subq.ai/pricing",
       "source_post": "https://openrouter.ai/subquadratic/subq-savant-1.5"
