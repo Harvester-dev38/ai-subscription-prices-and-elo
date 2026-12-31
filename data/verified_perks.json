@@ -1,17 +1,17 @@
 {
-  "verifiedDate": "2026-12-30",
+  "verifiedDate": "2026-12-31",
   "count": 37,
   "deals": [
     {
       "id": "openai-codex-holiday-resets",
       "category": "ai_student_cloud",
-      "vendor": "OpenAI ChatGPT & Codex — Rolling Dec 25–28 Holiday Quota Resets",
-      "statusType": "urgent",
+      "vendor": "OpenAI ChatGPT & Codex — Dec 25–28 Holiday Quota Resets",
+      "statusType": "active",
       "claimType": "paid_deal",
       "priceOrValue": "3 Consecutive Full Shared Token Pool Resets (Plus, Pro & Codex)",
-      "specsOrScope": "Dec 25, 26 & 28 UTC global resets (15–30m lag) · Verify via Settings > Usage & billing or CLI /status",
+      "specsOrScope": "Dec 25, 26 & 28 UTC resets completed · Refreshed pool live until your next rolling weekly cycle (/status)",
       "officialUrl": "https://chatgpt.com/pricing/",
-      "verifiedDate": "2026-12-29"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "subq-savant-1-5-launch-promo",
@@ -49,13 +49,13 @@
     {
       "id": "google-antigravity-holiday-reset",
       "category": "zero_cost_ai",
-      "vendor": "Google Antigravity — Christmas Free Gemini Quota Reset (\"Holiday Reset, On Us\")",
+      "vendor": "Google Antigravity — 2nd Year-End Gemini Quota Reset + Free Remote Agents",
       "statusType": "urgent",
       "claimType": "no_card",
-      "priceOrValue": "100% Free Full Gemini Quota Refresh (Weekly Reset Schedule Unchanged)",
-      "specsOrScope": "Auto-applied in Antigravity (Santa hat icon top-left) · Keeps original weekly refresh timer intact · No extra payment",
+      "priceOrValue": "2nd Bonus Gemini Quota Reset (Neon & Helium) + Free Remote Agents & Cloud Run",
+      "specsOrScope": "Dec 24 + Dec 28 UTC resets (@_mohansolo) · Weekly timer untouched · Free Remote Agents & Jules Dec 31 sunset migration",
       "officialUrl": "https://antigravity.google/",
-      "verifiedDate": "2026-12-29"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "openai-skydive-holiday-promo",
@@ -99,7 +99,7 @@
       "priceOrValue": "$1 Starter (Reg. $6/mo) · $11 Creator (Reg. $22/mo)",
       "specsOrScope": "Starter 30k credits or Creator 100k+ credits + Instant/Pro Voice Cloning + Commercial License · Ends Jan 12, 2027",
       "officialUrl": "https://elevenlabs.io/pricing",
-      "verifiedDate": "2026-12-30"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "openrouter-free-models-2026",
@@ -110,7 +110,7 @@
       "priceOrValue": "$0 / 1M Input & Output (20 RPM · 50 RPD Free / 1,000 RPD Funded)",
       "specsOrScope": "14 :free endpoints + openrouter/free router (incl. intellect-4:free, nemotron-3.5-super-vl:free, gemma-4-31b-it:free, glm-5.3:free)",
       "officialUrl": "https://openrouter.ai/collections/free-models",
-      "verifiedDate": "2026-12-30"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "prime-intellect-intellect-4-free",
@@ -231,7 +231,7 @@
       "priceOrValue": "$0 for 12 Months ($239.88 value)",
       "specsOrScope": "Gemini advanced limits + 5 TB Google One storage (SheerID 18+)",
       "officialUrl": "https://gemini.google/students/",
-      "verifiedDate": "2026-12-30"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "gemini-38-flash-intro",
@@ -242,7 +242,7 @@
       "priceOrValue": "50% Off Intro Token Rate ($0.75 / $3.75)",
       "specsOrScope": "1M context API · Doubles to $1.50 / $7.50 on Jan 1, 2027",
       "officialUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "verifiedDate": "2026-12-30"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "bfl-flux-3-1-holiday-25off",
@@ -253,7 +253,7 @@
       "priceOrValue": "25% Off Through Dec 31 (1K Fast $0.01125 · Quality $0.0225)",
       "specsOrScope": "Official bfl.ai/pricing promo · FLUX 3.1 Fast ($0.01125 1K / $0.0825 4K) & Quality ($0.0225 1K / $0.21 4K) · Ends Dec 31, 2026",
       "officialUrl": "https://bfl.ai/pricing",
-      "verifiedDate": "2026-12-30"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "elevenlabs-student-grants",
@@ -341,7 +341,7 @@
       "priceOrValue": "$15.98 – $27.98 / Year (Locked Renewal)",
       "specsOrScope": "1–2.5 GB KVM VPS · SSD · 3TB+ BW · New ctrl panel (1-click Ollama/n8n/Coolify)",
       "officialUrl": "https://www.racknerd.com/",
-      "verifiedDate": "2026-12-22"
+      "verifiedDate": "2026-12-31"
     },
     {
       "id": "cloudcone-holiday-2026",

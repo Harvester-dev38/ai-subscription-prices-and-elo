@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-30T01:07:35Z",
+  "last_verified_utc": "2026-12-31T01:09:43Z",
   "supported_languages": [
     "en",
     "zh",
@@ -111,6 +111,26 @@
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "gemini-omni-1-2-flash",
+      "name": "Google Gemini Omni 1.2 Flash (Video + Native Audio)",
+      "lab": "Google DeepMind",
+      "release_date": "2026-11-05",
+      "access": "Live Paid Developer API (Google AI Studio, Interactions API & OpenRouter · No Free Tier)",
+      "pricing": "$1.50/1M input · $9.00/1M text output · $12.00/1M video output (~$0.023/s 360p · ~$0.070/s 720p · ~$0.104/s 1080p · ~$0.209/s 4K)",
+      "benchmarks": "LMArena Text-to-Video #3 (Elo 1539, 63,147 votes), Image-to-Video #3 (Elo 1511, 144,345 votes), Video-Edit #6 (Elo 1388)",
+      "url": "https://aifrontierdb.com/models/gemini-omni-1-2-flash/"
+    },
+    {
+      "slug": "claude-opus-4-5-retirement-date",
+      "name": "Claude Opus 4.5 Retirement Date (Jan 22, 2027 Hard Cutoff)",
+      "lab": "Anthropic",
+      "release_date": "2025-11-01",
+      "access": "Deprecated 2026-11-23 · Retires 2027-01-22 (404 across Claude API, AWS Bedrock & Vertex AI)",
+      "pricing": "Migrate to claude-opus-5-6 ($4/$20, $0.20 cache), claude-opus-5-5, or claude-sonnet-5-6 ($2/$10, $0.10 cache)",
+      "benchmarks": "Official deprecation guide covering claude-opus-4-5-20251101 & claude-opus-4-5 shutdown and data-retention fallback",
+      "url": "https://aifrontierdb.com/models/claude-opus-4-5-retirement-date/"
+    },
     {
       "slug": "minicpm-o-5-5",
       "name": "OpenBMB MiniCPM-o 5.5 (35B-A3B Full-Duplex Omni Agent)",

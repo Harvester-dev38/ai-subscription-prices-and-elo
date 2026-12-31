@@ -3,7 +3,7 @@
 > **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 491 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
 
 **Language**: **English** | [简体中文 (中文完整版)](README.zh-CN.md)  
-**Last Auto-Audit (UTC)**: `2026-12-30T01:07:35Z` (`2026-12-30`) · **Live FX**: `1 USD = 6.6822 CNY`
+**Last Auto-Audit (UTC)**: `2026-12-31T01:09:43Z` (`2026-12-31`) · **Live FX**: `1 USD = 6.6754 CNY`
 
 ### Interactive Web Tools (Free, No Login Required)
 
@@ -17,14 +17,13 @@
 
 ---
 
-## 1. Urgent Official Holiday Perks & Closing Deadlines (2026-12-30)
+## 1. Urgent Official Holiday Perks & Closing Deadlines (2026-12-31)
 
 | Vendor / Program | Verified Benefit | Eligibility & Deadline | Primary Source |
 | :--- | :--- | :--- | :--- |
-| **OpenAI ChatGPT & Codex — Rolling Dec 25–28 Holiday Quota Resets** | 3 Consecutive Full Shared Token Pool Resets (Plus, Pro & Codex) | Dec 25, 26 & 28 UTC global resets (15–30m lag) · Verify via Settings > Usage & billing or CLI /status | [Official](https://chatgpt.com/pricing/) |
 | **Google Vids — 25 Free AI Videos (Omni 2.1 Flash & Lyria 3.5)** | $0 for Up to 25 AI Videos (Up from 4/mo · Ends Jan 31, 2027) | All personal Google & Workspace accounts at vids.new · Templates, personal avatars, captions & music | [Official](https://vids.new) |
 | **xAI Grok Bot — 2× Doubled Weekly Limits (Individual Plans)** | 2× Weekly Usage Pool Through Jan 4, 2027 (+2 Free Weeks US Referral) | Premium ($30) / Super ($100) / Ultra ($200) individual plans (Plus $8 excludes Grok Bot) · Ends Jan 4, 2027 | [Official](https://grok.com/product/bot) |
-| **Google Antigravity — Christmas Free Gemini Quota Reset ("Holiday Reset, On Us")** | 100% Free Full Gemini Quota Refresh (Weekly Reset Schedule Unchanged) | Auto-applied in Antigravity (Santa hat icon top-left) · Keeps original weekly refresh timer intact · No extra payment | [Official](https://antigravity.google/) |
+| **Google Antigravity — 2nd Year-End Gemini Quota Reset + Free Remote Agents** | 2nd Bonus Gemini Quota Reset (Neon & Helium) + Free Remote Agents & Cloud Run | Dec 24 + Dec 28 UTC resets (@_mohansolo) · Weekly timer untouched · Free Remote Agents & Jules Dec 31 sunset migration | [Official](https://antigravity.google/) |
 | **OpenAI ChatGPT Skydive Holiday Promo (60 Min/Week Free Computer-Use)** | Free 60 Min/Week Skydive Computer-Use (Separate from Codex Limits) | Auto-enabled on ChatGPT Plus (non-EEA/UK/CH) & ChatGPT Business Standard (global) · Mac/Win Desktop · Ends Jan 2, 2027 10am PT | [Official](https://help.openai.com/en/articles/20001753-skydive-holiday-promo) |
 | **Anthropic Claude 5.6 Holiday 2× Limits + Free Sonnet 5.6 Default** | 2× Paid Usage Limits (Dec 21–Jan 3) + Sonnet 5.6 FREE Default | Auto-applied on claude.ai Pro/Max/Ultra · Free users upgraded to Sonnet 5.6 ($0, No Card) | [Official](https://claude.com/pricing) |
 | **ElevenLabs Holiday Promo ($1 Starter · $11 Creator First Month)** | $1 Starter (Reg. $6/mo) · $11 Creator (Reg. $22/mo) | Starter 30k credits or Creator 100k+ credits + Instant/Pro Voice Cloning + Commercial License · Ends Jan 12, 2027 | [Official](https://elevenlabs.io/pricing) |
@@ -85,18 +84,18 @@
 | :-: | :--- | :--- | :-: | :---: | :---: | :-: | :-: |
 | #1 | **GLM 5.3 Flash (batch)** | Zhipu GLM | 1470 | `$0.023` / `$0.068` | `$0.0343` | **42,920 Elo/$** | 1M |
 | #2 | **Gemma 4 26B A4B  (TEE)** | Google | 1435 | `$0.032` / `$0.117` | `$0.0533` | **26,948 Elo/$** | 262K |
-| #3 | **Gemma 4 31B** | Google | 1443 | `$0.080` / `$0.133` | `$0.0932` | **15,474 Elo/$** | 262K |
+| #3 | **Gemma 4 31B** | Google | 1443 | `$0.087` / `$0.146` | `$0.1018` | **14,182 Elo/$** | 262K |
 | #4 | **MiMo-V2.6-Flash** | Xiaomi | 1451 | `$0.140` / `$0.280` | `$0.1750` | **8,291 Elo/$** | 1M |
-| #5 | **Qwen3.8 27B (TEE)** | Alibaba Qwen | 1443 | `$0.040` / `$1.250` | `$0.3425` | **4,213 Elo/$** | 262K |
+| #5 | **Qwen3.8 27B (TEE)** | Alibaba Qwen | 1444 | `$0.040` / `$1.250` | `$0.3425` | **4,216 Elo/$** | 262K |
 | #6 | **Qwen3.7 Plus (batch)** | Alibaba Qwen | 1454 | `$0.230` / `$0.920` | `$0.4025` | **3,612 Elo/$** | 262K |
 | #7 | **Gemini 3.5 Flash Lite (batch)** | Google | 1435 | `$0.150` / `$1.250` | `$0.4250` | **3,376 Elo/$** | 1M |
-| #8 | **Inkling Small (batch)** | Kuaishou Kling | 1443 | `$0.360` / `$0.960` | `$0.5100` | **2,829 Elo/$** | 524K |
-| #9 | **GLM 5.3 (batch)** | Zhipu GLM | 1477 | `$0.280` / `$1.249` | `$0.5223` | **2,828 Elo/$** | 1M |
-| #10 | **Kimi K3.2 Flash** | Moonshot AI | 1460 | `$0.300` / `$1.200` | `$0.5250` | **2,781 Elo/$** | 1M |
+| #8 | **GLM 5.3** | Zhipu GLM | 1476 | `$0.077` / `$1.554` | `$0.4466` | **3,305 Elo/$** | 1M |
+| #9 | **Inkling Small (batch)** | Kuaishou Kling | 1443 | `$0.360` / `$0.960` | `$0.5100` | **2,829 Elo/$** | 524K |
+| #10 | **Kimi K3.2 Flash** | Moonshot AI | 1458 | `$0.300` / `$1.200` | `$0.5250` | **2,777 Elo/$** | 1M |
 | #11 | **MiMo-V2.6-Pro** | Xiaomi | 1492 | `$0.435` / `$0.870` | `$0.5437` | **2,744 Elo/$** | 1M |
 | #12 | **Gemini 3 Flash Preview (batch)** | Google | 1466 | `$0.250` / `$1.500` | `$0.5625` | **2,606 Elo/$** | 1M |
 | #13 | **MiMo-V2.6-Flash-MOPD** | Xiaomi | 1451 | `$0.500` / `$1.000` | `$0.6250` | **2,322 Elo/$** | 1M |
-| #14 | **Gemini 3.8 Flash (batch)** | Google | 1501 | `$0.375` / `$1.875` | `$0.7500` | **2,001 Elo/$** | 1M |
+| #14 | **Gemini 3.8 Flash (batch)** | Google | 1502 | `$0.375` / `$1.875` | `$0.7500` | **2,003 Elo/$** | 1M |
 | #15 | **Gemini 3.7 Flash (batch)** | Google | 1490 | `$0.375` / `$1.875` | `$0.7500` | **1,987 Elo/$** | 1M |
 
 ---
@@ -106,16 +105,16 @@
 ### Overall Text Arena (Top 10 of 436)
 | Rank | Model | Lab | Elo (95% CI) | Votes | License |
 | :-: | :--- | :--- | :-: | :-: | :--- |
-| #1 | **GPT-6.3 Astra (Max)** | OpenAI | **1548** (±10) | 5,330 | Proprietary |
-| #2 | **Gemini 4 Carbon (High)** | Google | **1539** (±6) | 14,039 | Proprietary |
-| #3 | **Gemini 4 Argon (High)** | Google | **1531** (±4) | 44,244 | Proprietary |
-| #4 | **Gemini 4 Neon (xHigh)** | Google | **1528** (±6) | 16,030 | Proprietary |
-| #5 | **Claude Fable 5.1 (Max)** | Anthropic | **1511** (±5) | 27,829 | Proprietary |
-| #6 | **Claude Opus 5.5 (High)** | Anthropic | **1510** (±5) | 25,067 | Proprietary |
-| #7 | **Muse Wonder (Max)** | Meta | **1507** (±5) | 26,825 | Proprietary |
-| #8 | **Gemini 4 Hydrogen (xHigh)** | Google | **1506** (±6) | 15,203 | Proprietary |
-| #9 | **Claude Opus 5 (Max)** | Anthropic | **1506** (±5) | 35,251 | Proprietary |
-| #10 | **Gemini Helium (xHigh)** | Google | **1504** (±10) | 5,512 | Proprietary |
+| #1 | **GPT-6.3 Astra (Max)** | OpenAI | **1547** (±10) | 5,463 | Proprietary |
+| #2 | **Gemini 4 Carbon (High)** | Google | **1541** (±6) | 15,338 | Proprietary |
+| #3 | **Gemini 4 Argon (High)** | Google | **1532** (±4) | 44,206 | Proprietary |
+| #4 | **Gemini 4 Neon (xHigh)** | Google | **1528** (±6) | 17,384 | Proprietary |
+| #5 | **Claude Fable 5.1 (Max)** | Anthropic | **1510** (±5) | 28,335 | Proprietary |
+| #6 | **Claude Opus 5.5 (High)** | Anthropic | **1510** (±5) | 25,712 | Proprietary |
+| #7 | **Gemini 4 Hydrogen (xHigh)** | Google | **1509** (±6) | 16,636 | Proprietary |
+| #8 | **Claude Opus 5 (Max)** | Anthropic | **1506** (±5) | 35,220 | Proprietary |
+| #9 | **Muse Wonder (Max)** | Meta | **1505** (±5) | 28,292 | Proprietary |
+| #10 | **Gemini Helium (xHigh)** | Google | **1503** (±10) | 5,494 | Proprietary |
 
 ### Image-to-Video Arena (Top 10)
 *Tip: Top I2V models still output native 720p–1080p — compare pay-once 4K upscaling vs. monthly suites in our [4K Video Cost Calculator](https://aifrontierdb.com/calculators/ai-video-4k-cost/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar).*
