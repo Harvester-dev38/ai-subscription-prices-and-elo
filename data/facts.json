@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2026-12-31T01:09:43Z",
+  "last_verified_utc": "2027-01-01T01:15:19Z",
   "supported_languages": [
     "en",
     "zh",
@@ -31,7 +31,7 @@
     "openapi": "https://aifrontierdb.com/openapi.json"
   },
   "editorial_policy": "Every model specification, regional AI subscription price, API token rate, zero-cost AI perk, cost-value tool benchmark, and VPS/GPU promotion is cross-verified directly against official primary vendor documentation. Maintained by the engineering studio behind ClearPix AI (clearpixai.com) and ReelPenny (reelpenny.com).",
-  "contact": "qilong16475@gmail.com",
+  "contact": "hello@aifrontierdb.com",
   "directory_benchmarked_tools_count": 30,
   "directory_top_benchmarks": [
     {
@@ -58,7 +58,7 @@
       "rank": 4,
       "name": "OpenRouter",
       "category": "Multi-LLM Gateway",
-      "unit_cost": "14 live :free endpoints + openrouter/free across 491 models (no card)"
+      "unit_cost": "14 live :free endpoints + openrouter/free across 489 models (no card)"
     },
     {
       "rank": 5,
@@ -79,38 +79,58 @@
       "price_usd": 0,
       "billing": "free-queue",
       "languages": 7,
-      "contact": "qilong16475@gmail.com"
+      "contact": "hello@aifrontierdb.com"
     },
     {
       "tier": "Verified Badge Priority (7-14 days · official SVG badge auto-verified)",
       "price_usd": 0,
       "billing": "badge-fast-track",
       "languages": 7,
-      "contact": "qilong16475@gmail.com"
+      "contact": "hello@aifrontierdb.com"
     },
     {
       "tier": "48h Express Verified Listing (zero badge required · 100% refund if rejected)",
       "price_usd": 19,
       "billing": "one-time",
       "languages": 7,
-      "contact": "qilong16475@gmail.com"
+      "contact": "hello@aifrontierdb.com"
     },
     {
       "tier": "Featured Value Spotlight (24h · Home + Directory · Max 4 Slots)",
       "price_usd": 79,
       "billing": "monthly",
       "languages": 7,
-      "contact": "qilong16475@gmail.com"
+      "contact": "hello@aifrontierdb.com"
     },
     {
       "tier": "Deep Benchmark & Calculator Partner (90 days)",
       "price_usd": 199,
       "billing": "quarterly",
       "languages": 7,
-      "contact": "qilong16475@gmail.com"
+      "contact": "hello@aifrontierdb.com"
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "gpt-image-2-5-sunburst",
+      "name": "OpenAI GPT-Image-2.5 & 2.6 Sunburst",
+      "lab": "OpenAI",
+      "release_date": "2026-09-08",
+      "access": "Paid Developer API Only (v1/images/generations, v1/images/edits & Responses Tool · No Free Tier)",
+      "pricing": "$5/1M text in ($1.25 cached) · $8/1M image in ($2 cached) · $30/1M image out (~$0.0059 low, ~$0.0132 med, ~$0.0527 high @ 1024x1024; 2.5 supports -50% Batch)",
+      "benchmarks": "LMArena Image-Edit #1 (Elo 1518, 211,894 votes) & Text-to-Image #1 (Elo 1428, 106,442 votes); 2.6 adds SVG, GIF & complexity controls",
+      "url": "https://aifrontierdb.com/models/gpt-image-2-5-sunburst/"
+    },
+    {
+      "slug": "gemini-4-neon",
+      "name": "Google Gemini 4 Neon",
+      "lab": "Google DeepMind",
+      "release_date": "2026-11",
+      "access": "Paid Tier Only (Google AI Studio, Vertex AI & OpenRouter · No Free Tier)",
+      "pricing": "$3.00/$15.00 per 1M Standard · $1.50/$7.50 Batch & Flex (-50%) · $0.15 implicit cache read (-95%)",
+      "benchmarks": "LMArena Text #4 (Elo 1528, 17,384 votes), Agent #6 (23.7), WebDev #10 (Elo 1760); 1M unified context & 1M Long Decode",
+      "url": "https://aifrontierdb.com/models/gemini-4-neon/"
+    },
     {
       "slug": "gemini-omni-1-2-flash",
       "name": "Google Gemini Omni 1.2 Flash (Video + Native Audio)",
@@ -641,15 +661,21 @@
   ],
   "urgent_dec_2026_perks_and_vps": [
     {
+      "vendor": "Perplexity Computer Free DeepSeek V4.1 Flash & Amazon Ergo",
+      "offer": "0-credit usage on DeepSeek V4.1 Flash 1214 (Pro/Max/Enterprise) & Amazon Ergo 1.0 (Pro/Max) via Mac/Win/CLI Custom orchestrator",
+      "deadline": "2027-01-31",
+      "official_url": "https://www.perplexity.ai/"
+    },
+    {
       "vendor": "OpenAI ChatGPT & Codex Holiday Quota Resets",
       "offer": "3 consecutive rolling holiday resets (Dec 25, 26 & 28 UTC) on Plus/Pro & Codex shared pools; verify via Settings > Usage or CLI /status",
       "status": "Verified Dec 25-28",
       "official_url": "https://chatgpt.com/pricing/"
     },
     {
-      "vendor": "Black Forest Labs FLUX 3.1 Image Fast & Quality",
-      "offer": "25% off official API ($0.01125 1K Fast / $0.0225 1K Quality) thru Dec 31; FLUX 3 Image Klein stays $0.009/img 1K",
-      "deadline": "2026-12-31",
+      "vendor": "Black Forest Labs FLUX 3.1 Video Fast & Quality",
+      "offer": "25% off official Video API (HD Fast $0.075/s, Quality $0.09/s) thru Jan 6; note FLUX 3.1 Image 25% off ended Dec 31",
+      "deadline": "2027-01-06",
       "official_url": "https://bfl.ai/pricing"
     },
     {
@@ -711,9 +737,9 @@
       "official_url": "https://clearpixai.com/"
     },
     {
-      "vendor": "Google AI Pro Student",
-      "offer": "12 months FREE ($239.88 value + 5TB)",
-      "deadline": "2026-12-31",
+      "vendor": "Google AI Pro Student (Closed Dec 31)",
+      "offer": "12 months FREE ($239.88 value + 5TB) — official redemption window ended Dec 31, 2026",
+      "status": "Expired Dec 31",
       "official_url": "https://gemini.google/students/"
     },
     {
@@ -730,7 +756,7 @@
     },
     {
       "vendor": "OpenRouter Free Models",
-      "offer": "14 live :free endpoints + openrouter/free router across 491 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
+      "offer": "14 live :free endpoints + openrouter/free router across 489 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
       "status": "Active daily",
       "official_url": "https://openrouter.ai/collections/free-models",
       "source_post": "https://x.com/lwssfxhj/status/2132909482665705648"
@@ -796,8 +822,8 @@
       "official_url": "https://www.oracle.com/cloud/free/"
     },
     {
-      "vendor": "RackNerd Holiday KVM VPS",
-      "offer": "$15.98-$27.98/yr locked renewal + Dec 31 Giveaway",
+      "vendor": "RackNerd Locked-Renewal KVM VPS",
+      "offer": "$15.98-$27.98/yr locked renewal (Dec 31 Giveaway ended)",
       "official_url": "https://www.racknerd.com/"
     },
     {

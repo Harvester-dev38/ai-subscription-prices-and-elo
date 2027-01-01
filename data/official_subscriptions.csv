@@ -1,18 +1,18 @@
 ﻿id,provider,plan_name,cycle,channel,us_price_usd,lowest_country,lowest_local_price,lowest_usd_equiv,lowest_cny_equiv,savings_pct,official_url,verified_date
 chatgpt-go,OpenAI ChatGPT,ChatGPT Go,monthly,web,8.0,EG,EGP 192.98,3.58,23.9,55,https://chatgpt.com/pricing/,2026-12-29
-chatgpt-plus,OpenAI ChatGPT,ChatGPT Plus,monthly,web,20.0,PH,₱982.14 (₱999 incl. VAT),15.26,101.87,24,https://chatgpt.com/pricing/,2026-12-29
-chatgpt-pro-100,OpenAI ChatGPT,ChatGPT Pro 100,monthly,web,100.0,MX,"MX$1,700",85.38,569.95,15,https://chatgpt.com/pricing/,2026-12-29
-chatgpt-pro-200,OpenAI ChatGPT,ChatGPT Pro 200,monthly,web,200.0,PH,"₱8,919.64 (₱9,990 incl. VAT)",138.61,925.28,31,https://chatgpt.com/pricing/,2026-12-29
-chatgpt-pro-500,OpenAI ChatGPT,ChatGPT Pro 500,monthly,web,500.0,CL,"CLP 428,563",422.21,2818.42,16,https://chatgpt.com/pricing/,2026-12-28
-claude-pro,Anthropic Claude,Claude Pro,monthly,ios,20.0,PK,"PKR 4,900",17.71,118.22,11,https://claude.com/pricing,2026-12-29
-claude-pro-annual,Anthropic Claude,Claude Pro Annual,annual,ios,200.0,EG,"EGP 9,999.99 / yr",185.6,1238.95,7,https://claude.com/pricing,2026-12-29
-claude-max-5x,Anthropic Claude,Claude Max ($100 · incl. $100 API),monthly,web,100.0,NZ,NZ$173.91,93.52,624.28,6,https://claude.com/pricing,2026-12-29
-claude-ultra-20x,Anthropic Claude,Claude Ultra / Max 20x ($200 · incl. $200 API),monthly,web,200.0,NZ,NZ$347.83,187.04,1248.57,6,https://claude.com/pricing,2026-12-28
+chatgpt-plus,OpenAI ChatGPT,ChatGPT Plus,monthly,web,20.0,PH,₱982.14 (₱999 incl. VAT),15.26,101.88,24,https://chatgpt.com/pricing/,2026-12-29
+chatgpt-pro-100,OpenAI ChatGPT,ChatGPT Pro 100,monthly,web,100.0,MX,"MX$1,700",85.38,570.02,15,https://chatgpt.com/pricing/,2026-12-29
+chatgpt-pro-200,OpenAI ChatGPT,ChatGPT Pro 200,monthly,web,200.0,PH,"₱8,919.64 (₱9,990 incl. VAT)",138.61,925.4,31,https://chatgpt.com/pricing/,2026-12-29
+chatgpt-pro-500,OpenAI ChatGPT,ChatGPT Pro 500,monthly,web,500.0,CL,"CLP 428,563",422.21,2818.8,16,https://chatgpt.com/pricing/,2026-12-28
+claude-pro,Anthropic Claude,Claude Pro,monthly,ios,20.0,PK,"PKR 4,900",17.71,118.24,11,https://claude.com/pricing,2026-12-29
+claude-pro-annual,Anthropic Claude,Claude Pro Annual,annual,ios,200.0,EG,"EGP 9,999.99 / yr",185.6,1239.12,7,https://claude.com/pricing,2026-12-29
+claude-max-5x,Anthropic Claude,Claude Max ($100 · incl. $100 API),monthly,web,100.0,NZ,NZ$173.91,93.52,624.37,6,https://claude.com/pricing,2026-12-29
+claude-ultra-20x,Anthropic Claude,Claude Ultra / Max 20x ($200 · incl. $200 API),monthly,web,200.0,NZ,NZ$347.83,187.04,1248.74,6,https://claude.com/pricing,2026-12-28
 google-ai-plus,Google AI (Gemini),Google AI Plus,monthly,web,4.99,BO,BOB 34.99,3.0,20.03,40,https://one.google.com/about/google-ai-plans/,2026-12-29
-google-ai-pro,Google AI (Gemini),Google AI Pro (+5TB),monthly,web,19.99,BO,BOB 139.99,11.97,79.9,40,https://one.google.com/about/google-ai-plans/,2026-12-29
-google-ai-ultra-5x,Google AI (Gemini),Google AI Ultra 5x,monthly,web,99.99,BD,"BDT 8,100",64.59,431.16,35,https://one.google.com/about/google-ai-plans/,2026-12-29
-google-ai-ultra-20x,Google AI (Gemini),Google AI Ultra 20x (+20–30TB),monthly,web,199.99,BO,"BOB 1,399.99",119.74,799.31,40,https://one.google.com/about/google-ai-plans/,2026-12-28
-grok-plus,xAI Grok (X Sub),Grok Plus (X Sub),monthly,web,8.0,US,$8.00 ($80/yr),8.0,53.4,0,https://grok.com/,2026-12-29
-grok-premium,xAI Grok (X Sub),Grok Premium (4x · Grok Bot + X Premium+),monthly,ios,30.0,CA,CA$41.99,29.26,195.32,2,https://grok.com/,2026-12-28
-grok-super,xAI Grok (X Sub),Grok Super (15x · Priority),monthly,web,100.0,US,"$100.00 ($1,000/yr)",100.0,667.54,0,https://grok.com/,2026-12-28
-grok-ultra,xAI Grok (X Sub),Grok Ultra (50x · Frontier),monthly,web,200.0,US,"$200.00 ($2,000/yr)",200.0,1335.08,0,https://grok.com/,2026-12-28
+google-ai-pro,Google AI (Gemini),Google AI Pro (+5TB),monthly,web,19.99,BO,BOB 139.99,11.97,79.92,40,https://one.google.com/about/google-ai-plans/,2027-01-01
+google-ai-ultra-5x,Google AI (Gemini),Google AI Ultra 5x,monthly,web,99.99,BD,"BDT 8,100",64.59,431.22,35,https://one.google.com/about/google-ai-plans/,2026-12-29
+google-ai-ultra-20x,Google AI (Gemini),Google AI Ultra 20x (+20–30TB),monthly,web,199.99,BO,"BOB 1,399.99",119.74,799.42,40,https://one.google.com/about/google-ai-plans/,2026-12-28
+grok-plus,xAI Grok (X Sub),Grok Plus (X Sub),monthly,web,8.0,US,$8.00 ($80/yr),8.0,53.41,0,https://grok.com/,2026-12-29
+grok-premium,xAI Grok (X Sub),Grok Premium (4x · Grok Bot + X Premium+),monthly,ios,30.0,CA,CA$41.99,29.26,195.35,2,https://grok.com/,2026-12-28
+grok-super,xAI Grok (X Sub),Grok Super (15x · Priority),monthly,web,100.0,US,"$100.00 ($1,000/yr)",100.0,667.63,0,https://grok.com/,2026-12-28
+grok-ultra,xAI Grok (X Sub),Grok Ultra (50x · Frontier),monthly,web,200.0,US,"$200.00 ($2,000/yr)",200.0,1335.26,0,https://grok.com/,2026-12-28
