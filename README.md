@@ -3,7 +3,7 @@
 > **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 490 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
 
 **Language**: **English** | [简体中文 (中文完整版)](README.zh-CN.md)  
-**Last Auto-Audit (UTC)**: `2027-01-02T01:11:18Z` (`2027-01-02`) · **Live FX**: `1 USD = 6.6795 CNY`
+**Last Auto-Audit (UTC)**: `2027-01-02T01:49:59Z` (`2027-01-02`) · **Live FX**: `1 USD = 6.6795 CNY`
 
 ### Interactive Web Tools (Free, No Login Required)
 
