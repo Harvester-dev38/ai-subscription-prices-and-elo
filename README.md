@@ -1,9 +1,9 @@
 # AI Subscription Prices, Verified Perks & LLM Elo-per-Dollar Radar (2026)
 
-> **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 489 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
+> **Open-data mirror of [AI Frontier DB](https://aifrontierdb.com/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar)** — daily automated audit of **official regional AI subscription prices** (ChatGPT, Claude, Google AI Pro, Grok across 33 countries), **LMArena 11-arena blind ratings × 490 live OpenRouter API prices (Elo per Dollar)**, and **verified zero-cost perks / holiday deadlines**. Zero shared accounts, zero grey-market keys, 100% primary sources under **CC BY 4.0**.
 
 **Language**: **English** | [简体中文 (中文完整版)](README.zh-CN.md)  
-**Last Auto-Audit (UTC)**: `2027-01-01T01:15:19Z` (`2027-01-01`) · **Live FX**: `1 USD = 6.6763 CNY`
+**Last Auto-Audit (UTC)**: `2027-01-02T01:11:18Z` (`2027-01-02`) · **Live FX**: `1 USD = 6.6795 CNY`
 
 ### Interactive Web Tools (Free, No Login Required)
 
@@ -12,26 +12,27 @@
 | **30-Second AI Plan Advisor + PNG Card** | Pick your country, monthly budget & student/no-card eligibility -> computes lowest official stack + downloadable PNG summary + Bot setup prompt | [Open AI Plan Advisor](https://aifrontierdb.com/advisor/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **11-Arena LLM & Elo-per-Dollar Board** | Live LMArena (CC BY 4.0) × OpenRouter rankings across Text, Coding, Vision, Video & Elo/\$ (CSV / PNG / JSON export) | [Open Elo/\$ Leaderboard](https://aifrontierdb.com/leaderboard/?tab=__value&utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **33-Region Official Subscription Matrix** | Compare official web/App Store local prices for ChatGPT Plus/Pro, Claude Pro/Max, Google AI Pro & Grok | [Compare All 33 Regions](https://aifrontierdb.com/subscriptions/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
-| **Active Perks, Student Grants & Free GPU** | All 38 verified holiday offers, student years & no-card free API/compute tiers | [Browse Verified Deals](https://aifrontierdb.com/deals/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
+| **Active Perks, Student Grants & Free GPU** | All 39 verified holiday offers, student years & no-card free API/compute tiers | [Browse Verified Deals](https://aifrontierdb.com/deals/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 | **16-Platform Live AI Outage Radar** | Real-time status monitor across OpenAI, Anthropic, Google, xAI, DeepSeek, OpenRouter & Hugging Face | [Open Status Radar](https://aifrontierdb.com/radar/?utm_source=github&utm_medium=oss_repo&utm_campaign=price_elo_radar) |
 
 ---
 
-## 1. Urgent Official Holiday Perks & Closing Deadlines (2027-01-01)
+## 1. Urgent Official Holiday Perks & Closing Deadlines (2027-01-02)
 
 | Vendor / Program | Verified Benefit | Eligibility & Deadline | Primary Source |
 | :--- | :--- | :--- | :--- |
+| **River Pilot (Open-Source Harness) — Free Astra, Claude, Gemini, Kimi & DeepSeek Tokens** | Free Frontier Token Grant (GPT-6.3 Astra, Claude, Gemini, Kimi K3.1 Pro & DeepSeek V4.1 Flash) | Open-source desktop multi-agent coding harness (riverai-org/river-pilot) · Announced Jan 1 23:44 UTC | [Official](https://river.ai/pilot) |
 | **Perplexity Computer — Free DeepSeek V4.1 Flash & Amazon Ergo (Ends Jan 31)** | 0-Credit Model Waiver on DeepSeek V4.1 Flash & Amazon Ergo 1.0 (Thru Jan 31) | Paid Pro & Max (both models) · Enterprise Pro/Max (DeepSeek V4.1 Flash) · Mac, Windows & CLI Custom Orchestrator | [Official](https://www.perplexity.ai/) |
 | **Google Vids — 25 Free AI Videos (Omni 2.1 Flash & Lyria 3.5)** | $0 for Up to 25 AI Videos (Up from 4/mo · Ends Jan 31, 2027) | All personal Google & Workspace accounts at vids.new · Templates, personal avatars, captions & music | [Official](https://vids.new) |
 | **xAI Grok Bot — 2× Doubled Weekly Limits (Individual Plans)** | 2× Weekly Usage Pool Through Jan 4, 2027 (+2 Free Weeks US Referral) | Premium ($30) / Super ($100) / Ultra ($200) individual plans (Plus $8 excludes Grok Bot) · Ends Jan 4, 2027 | [Official](https://grok.com/product/bot) |
-| **Google Antigravity — 2nd Year-End Gemini Quota Reset + Free Remote Agents** | 2nd Bonus Gemini Quota Reset (Neon & Helium) + Free Remote Agents & Cloud Run | Dec 24 + Dec 28 UTC resets (@_mohansolo) · Weekly timer untouched · Free Remote Agents & Jules Dec 31 sunset migration | [Official](https://antigravity.google/) |
-| **OpenAI ChatGPT Skydive Holiday Promo (60 Min/Week Free Computer-Use)** | Free 60 Min/Week Skydive Computer-Use (Separate from Codex Limits) | Auto-enabled on ChatGPT Plus (non-EEA/UK/CH) & ChatGPT Business Standard (global) · Mac/Win Desktop · Ends Jan 2, 2027 10am PT | [Official](https://help.openai.com/en/articles/20001753-skydive-holiday-promo) |
-| **Anthropic Claude 5.6 Holiday 2× Limits + Free Sonnet 5.6 Default** | 2× Paid Usage Limits (Dec 21–Jan 3) + Sonnet 5.6 FREE Default | Auto-applied on claude.ai Pro/Max/Ultra · Free users upgraded to Sonnet 5.6 ($0, No Card) | [Official](https://claude.com/pricing) |
+| **Google Antigravity — 3rd (New Year!) Gemini Quota Reset + Free Remote Agents** | New Year Gemini Quota Reset (Jan 1/2 UTC) + Free Remote Agents & Cloud Run | Dec 24, Dec 28 & Jan 1/2 UTC resets (@_mohansolo) · Weekly timer untouched · 318 releases in 2026 & 1M+ Android installs | [Official](https://antigravity.google/) |
+| **OpenAI ChatGPT Skydive Holiday Promo (60 Min/Week Free Computer-Use)** | Free 60 Min/Week Skydive Computer-Use (Separate from Codex Limits) | Auto-enabled on ChatGPT Plus (non-EEA/UK/CH) & ChatGPT Business Standard (global) · Mac/Win Desktop · ENDS TODAY Jan 2 10am PT | [Official](https://help.openai.com/en/articles/20001753-skydive-holiday-promo) |
+| **Anthropic Claude 5.6 Holiday 2× Limits + Free Sonnet 5.6 Default** | 2× Paid Usage Limits (Ends Tomorrow Jan 3) + Sonnet 5.6 FREE Default | Auto-applied on claude.ai Pro/Max/Ultra · Ends Jan 3, 2027 4pm PT · Free users get Sonnet 5.6 ($0, No Card) | [Official](https://claude.com/pricing) |
 | **ElevenLabs Holiday Promo ($1 Starter · $11 Creator First Month)** | $1 Starter (Reg. $6/mo) · $11 Creator (Reg. $22/mo) | Starter 30k credits or Creator 100k+ credits + Instant/Pro Voice Cloning + Commercial License · Ends Jan 12, 2027 | [Official](https://elevenlabs.io/pricing) |
 | **Black Forest Labs — FLUX 3.1 Video Fast & Quality (25% Off API Until Jan 6)** | 25% Off Video API Thru Jan 6 (HD Fast $0.075/s · Quality $0.09/s) | Official bfl.ai/pricing promo · FLUX 3.1 Video ends Jan 6, 2027 (note FLUX 3.1 Image 25% off ended Dec 31) | [Official](https://bfl.ai/pricing) |
 
 <details>
-<summary><strong>Expand Top No-Card Free AI APIs & Compute Tiers (8 highlights — full 38 in data/verified_perks.json)</strong></summary>
+<summary><strong>Expand Top No-Card Free AI APIs & Compute Tiers (8 highlights — full 39 in data/verified_perks.json)</strong></summary>
 
 | Vendor / Platform | Free Allowance | Scope & Requirements | Primary Source |
 | :--- | :--- | :--- | :--- |
@@ -81,7 +82,7 @@
 | Rank | Model | Lab | Blind Elo | In / Out ($/1M) | 3:1 Blended | **Elo per $** | Context |
 | :-: | :--- | :--- | :-: | :---: | :---: | :-: | :-: |
 | #1 | **GLM 5.3 Flash (batch)** | Zhipu GLM | 1470 | `$0.023` / `$0.068` | `$0.0343` | **42,920 Elo/$** | 1M |
-| #2 | **Gemma 4 26B A4B  (TEE)** | Google | 1435 | `$0.032` / `$0.117` | `$0.0533` | **26,948 Elo/$** | 262K |
+| #2 | **Gemma 4 26B A4B** | Google | 1435 | `$0.024` / `$0.086` | `$0.0395` | **36,329 Elo/$** | 262K |
 | #3 | **Gemma 4 31B** | Google | 1443 | `$0.079` / `$0.132` | `$0.0922` | **15,642 Elo/$** | 262K |
 | #4 | **MiMo-V2.6-Flash** | Xiaomi | 1451 | `$0.140` / `$0.280` | `$0.1750` | **8,291 Elo/$** | 1M |
 | #5 | **Qwen3.8 27B (TEE)** | Alibaba Qwen | 1444 | `$0.040` / `$1.250` | `$0.3425` | **4,216 Elo/$** | 262K |
@@ -93,8 +94,8 @@
 | #11 | **MiMo-V2.6-Pro** | Xiaomi | 1492 | `$0.435` / `$0.870` | `$0.5437` | **2,744 Elo/$** | 1M |
 | #12 | **Gemini 3 Flash Preview (batch)** | Google | 1466 | `$0.250` / `$1.500` | `$0.5625` | **2,606 Elo/$** | 1M |
 | #13 | **MiMo-V2.6-Flash-MOPD** | Xiaomi | 1451 | `$0.500` / `$1.000` | `$0.6250` | **2,322 Elo/$** | 1M |
-| #14 | **Gemini 3.8 Flash (batch)** | Google | 1502 | `$0.375` / `$1.875` | `$0.7500` | **2,003 Elo/$** | 1M |
-| #15 | **Gemini 3.7 Flash (batch)** | Google | 1490 | `$0.375` / `$1.875` | `$0.7500` | **1,987 Elo/$** | 1M |
+| #14 | **Qwen3.6 Plus** | Alibaba Qwen | 1436 | `$0.325` / `$1.950` | `$0.7312` | **1,964 Elo/$** | 1M |
+| #15 | **GLM 4.7** | Zhipu GLM | 1436 | `$0.400` / `$1.750` | `$0.7375` | **1,947 Elo/$** | 202K |
 
 ---
 
@@ -153,7 +154,7 @@ curl -s https://aifrontierdb.com/openapi.json
 | [`data/elo_per_dollar.csv`](data/elo_per_dollar.csv) | All 45 tier-matched LLM Elo-per-Dollar rankings |
 | [`data/text_arena_top50.csv`](data/text_arena_top50.csv) | Top 50 LMArena Text blind ratings with 95% confidence intervals |
 | [`data/image_to_video_arena.csv`](data/image_to_video_arena.csv) | Top 30 LMArena Image-to-Video blind ratings |
-| [`data/verified_perks.json`](data/verified_perks.json) | All 38 audited holiday offers, student grants, VPS deals & free GPU/API tiers |
+| [`data/verified_perks.json`](data/verified_perks.json) | All 39 audited holiday offers, student grants, VPS deals & free GPU/API tiers |
 | [`data/facts.json`](data/facts.json) | Full structured fact sheet & verified source manifest |
 
 ### Methodology & Disclaimer

@@ -1,46 +1,46 @@
 ﻿rank,model,openrouter_id,org,country,elo,input_per_1m_usd,output_per_1m_usd,weighted_3to1_usd,elo_per_dollar,context,verified_utc
-1,GLM 5.3 Flash (batch),z-ai/glm-5.3-flash:batch,Zhipu GLM,CN,1470,0.023,0.068,0.0343,42919.7,1048576,2027-01-01T01:13:39Z
-2,Gemma 4 26B A4B  (TEE),google/gemma-4-26b-a4b-it:tee,Google,US,1435,0.032,0.117,0.0533,26948.4,262144,2027-01-01T01:13:39Z
-3,Gemma 4 31B,google/gemma-4-31b-it,Google,US,1443,0.079,0.132,0.0922,15642.3,262144,2027-01-01T01:13:39Z
-4,MiMo-V2.6-Flash,xiaomi/mimo-v2.6-flash,Xiaomi,CN,1451,0.14,0.28,0.175,8291.4,1048576,2027-01-01T01:13:39Z
-5,Qwen3.8 27B (TEE),qwen/qwen3.8-27b:tee,Alibaba Qwen,CN,1444,0.04,1.25,0.3425,4216.1,262144,2027-01-01T01:13:39Z
-6,Qwen3.7 Plus (batch),qwen/qwen3.7-plus:batch,Alibaba Qwen,CN,1454,0.23,0.92,0.4025,3612.4,262144,2027-01-01T01:13:39Z
-7,Gemini 3.5 Flash Lite (batch),google/gemini-3.5-flash-lite:batch,Google,US,1435,0.15,1.25,0.425,3376.5,1048576,2027-01-01T01:13:39Z
-8,GLM 5.3,z-ai/glm-5.3,Zhipu GLM,CN,1476,0.0774,1.554,0.4466,3305.3,1048576,2027-01-01T01:13:39Z
-9,Inkling Small (batch),thinkingmachines/inkling-small:batch,Kuaishou Kling,CN,1443,0.36,0.96,0.51,2829.4,524288,2027-01-01T01:13:39Z
-10,Kimi K3.2 Flash,moonshotai/kimi-k3.2-flash,Moonshot AI,CN,1458,0.3,1.2,0.525,2777.1,1048576,2027-01-01T01:13:39Z
-11,MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro,Xiaomi,CN,1492,0.435,0.87,0.5437,2743.9,1048576,2027-01-01T01:13:39Z
-12,Gemini 3 Flash Preview (batch),google/gemini-3-flash-preview:batch,Google,US,1466,0.25,1.5,0.5625,2606.2,1048576,2027-01-01T01:13:39Z
-13,MiMo-V2.6-Flash-MOPD,xiaomi/mimo-v2.6-flash-mopd,Xiaomi,CN,1451,0.5,1.0,0.625,2321.6,1048576,2027-01-01T01:13:39Z
-14,Gemini 3.8 Flash (batch),google/gemini-3.8-flash:batch,Google,US,1502,0.375,1.875,0.75,2002.7,1048576,2027-01-01T01:13:39Z
-15,Gemini 3.7 Flash (batch),google/gemini-3.7-flash:batch,Google,US,1490,0.375,1.875,0.75,1986.7,1048576,2027-01-01T01:13:39Z
-16,Gemini 3.6 Flash (batch),google/gemini-3.6-flash:batch,Google,US,1480,0.375,1.875,0.75,1973.3,1048576,2027-01-01T01:13:39Z
-17,Qwen3.6 Plus,qwen/qwen3.6-plus,Alibaba Qwen,CN,1436,0.325,1.95,0.7312,1963.8,1000000,2027-01-01T01:13:39Z
-18,GLM 4.7,z-ai/glm-4.7,Zhipu GLM,CN,1436,0.4,1.75,0.7375,1947.1,202752,2027-01-01T01:13:39Z
-19,GLM 4.6,z-ai/glm-4.6,Zhipu GLM,CN,1440,0.5,2.0,0.875,1645.7,202752,2027-01-01T01:13:39Z
-20,GLM 5,z-ai/glm-5,Zhipu GLM,CN,1446,0.6,1.92,0.93,1554.8,204800,2027-01-01T01:13:39Z
-21,Kimi K2.5,moonshotai/kimi-k2.5,Moonshot AI,CN,1444,0.6,3.0,1.2,1203.3,262144,2027-01-01T01:13:39Z
-22,Qwen3.5 397B A17B,qwen/qwen3.5-397b-a17b,Alibaba Qwen,CN,1437,0.5,3.6,1.275,1127.1,262144,2027-01-01T01:13:39Z
-23,GLM 5.2,z-ai/glm-5.2,Zhipu GLM,CN,1470,0.065,5.2,1.3488,1089.9,1048576,2027-01-01T01:13:39Z
-24,Kimi K2.6,moonshotai/kimi-k2.6,Moonshot AI,CN,1456,0.65,3.41,1.34,1086.6,262144,2027-01-01T01:13:39Z
-25,MiniMax M4,minimax/minimax-m4,MiniMax,CN,1440,0.8,3.1,1.375,1047.3,1048576,2027-01-01T01:13:39Z
-26,Gemini 4 Hydrogen (batch),google/gemini-4-hydrogen:batch,Google,US,1509,0.75,3.75,1.5,1006.0,1048576,2027-01-01T01:13:39Z
-27,Gemini Helium (batch),google/gemini-helium:batch,Google,US,1503,0.75,3.75,1.5,1002.0,1048576,2027-01-01T01:13:39Z
-28,DeepSeek V4 Pro 0423,deepseek/deepseek-v4-pro,DeepSeek,CN,1452,1.3,2.6,1.625,893.5,1048576,2027-01-01T01:13:39Z
-29,Gemini 3.5 Flash (batch),google/gemini-3.5-flash:batch,Google,US,1483,0.75,4.5,1.6875,878.8,1048576,2027-01-01T01:13:39Z
-30,Kimi K3.1 Pro (batch),moonshotai/kimi-k3.1-pro:batch,Moonshot AI,CN,1457,0.372,5.583,1.6747,870.0,1048576,2027-01-01T01:13:39Z
-31,Qwen3.8 Max (0902) (batch),qwen/qwen3.8-max-0902:batch,Alibaba Qwen,CN,1487,1.15,3.45,1.725,862.0,262144,2027-01-01T01:13:39Z
-32,GPT-5.1 (batch),openai/gpt-5.1:batch,OpenAI,US,1443,0.625,5.0,1.7188,839.6,400000,2027-01-01T01:13:39Z
-33,Muse Spark 1.3,meta/muse-spark-1.3,Meta,US,1493,1.25,4.25,2.0,746.5,1048576,2027-01-01T01:13:39Z
-34,Muse Spark 1.2,meta/muse-spark-1.2,Meta,US,1485,1.25,4.25,2.0,742.5,1048576,2027-01-01T01:13:39Z
-35,Muse Spark 1.1,meta/muse-spark-1.1,Meta,US,1479,1.25,4.25,2.0,739.5,1048576,2027-01-01T01:13:39Z
-36,Claude Sonnet 5.5 (batch),anthropic/claude-sonnet-5.5:batch,Anthropic,US,1469,1.0,5.0,2.0,734.5,1000000,2027-01-01T01:13:39Z
-37,DeepSeek V4 Pro 0813,deepseek/deepseek-v4-pro-0813,DeepSeek,CN,1452,1.32,3.96,1.98,733.3,1048576,2027-01-01T01:13:39Z
-38,Claude Sonnet 5.6 (batch),anthropic/claude-sonnet-5.6:batch,Anthropic,US,1459,1.0,5.0,2.0,729.5,1000000,2027-01-01T01:13:39Z
-39,GPT-6.1 Sol (batch),openai/gpt-6.1-sol:batch,OpenAI,US,1446,1.0,5.0,2.0,723.0,1050000,2027-01-01T01:13:39Z
-40,Claude Sonnet 5 (batch),anthropic/claude-sonnet-5:batch,Anthropic,US,1442,1.0,5.0,2.0,721.0,1000000,2027-01-01T01:13:39Z
-41,Inkling,thinkingmachines/inkling,Kuaishou Kling,CN,1443,1.2,5.0,2.15,671.2,1048576,2027-01-01T01:13:39Z
-42,Gemini 3.1 Pro Preview (batch),google/gemini-3.1-pro-preview:batch,Google,US,1480,1.0,6.0,2.25,657.8,1048576,2027-01-01T01:13:39Z
-43,GPT-5.6 Terra (batch),openai/gpt-5.6-terra:batch,OpenAI,US,1449,1.0,6.0,2.25,644.0,1050000,2027-01-01T01:13:39Z
-44,GPT-5.4 (batch),openai/gpt-5.4:batch,OpenAI,US,1469,1.25,7.5,2.8125,522.3,1050000,2027-01-01T01:13:39Z
-45,Gemini 4 Neon (batch),google/gemini-4-neon:batch,Google,US,1528,1.5,7.5,3.0,509.3,1048576,2027-01-01T01:13:39Z
+1,GLM 5.3 Flash (batch),z-ai/glm-5.3-flash:batch,Zhipu GLM,CN,1470,0.023,0.068,0.0343,42919.7,1048576,2027-01-02T01:02:43Z
+2,Gemma 4 26B A4B ,google/gemma-4-26b-a4b-it,Google,US,1435,0.024,0.086,0.0395,36329.1,262144,2027-01-02T01:02:43Z
+3,Gemma 4 31B,google/gemma-4-31b-it,Google,US,1443,0.079,0.132,0.0922,15642.3,262144,2027-01-02T01:02:43Z
+4,MiMo-V2.6-Flash,xiaomi/mimo-v2.6-flash,Xiaomi,CN,1451,0.14,0.28,0.175,8291.4,1048576,2027-01-02T01:02:43Z
+5,Qwen3.8 27B (TEE),qwen/qwen3.8-27b:tee,Alibaba Qwen,CN,1444,0.04,1.25,0.3425,4216.1,262144,2027-01-02T01:02:43Z
+6,Qwen3.7 Plus (batch),qwen/qwen3.7-plus:batch,Alibaba Qwen,CN,1454,0.23,0.92,0.4025,3612.4,262144,2027-01-02T01:02:43Z
+7,Gemini 3.5 Flash Lite (batch),google/gemini-3.5-flash-lite:batch,Google,US,1435,0.15,1.25,0.425,3376.5,1048576,2027-01-02T01:02:43Z
+8,GLM 5.3,z-ai/glm-5.3,Zhipu GLM,CN,1476,0.0774,1.554,0.4466,3305.3,1048576,2027-01-02T01:02:43Z
+9,Inkling Small (batch),thinkingmachines/inkling-small:batch,Kuaishou Kling,CN,1443,0.36,0.96,0.51,2829.4,524288,2027-01-02T01:02:43Z
+10,Kimi K3.2 Flash,moonshotai/kimi-k3.2-flash,Moonshot AI,CN,1458,0.3,1.2,0.525,2777.1,1048576,2027-01-02T01:02:43Z
+11,MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro,Xiaomi,CN,1492,0.435,0.87,0.5437,2743.9,1048576,2027-01-02T01:02:43Z
+12,Gemini 3 Flash Preview (batch),google/gemini-3-flash-preview:batch,Google,US,1466,0.25,1.5,0.5625,2606.2,1048576,2027-01-02T01:02:43Z
+13,MiMo-V2.6-Flash-MOPD,xiaomi/mimo-v2.6-flash-mopd,Xiaomi,CN,1451,0.5,1.0,0.625,2321.6,1048576,2027-01-02T01:02:43Z
+14,Qwen3.6 Plus,qwen/qwen3.6-plus,Alibaba Qwen,CN,1436,0.325,1.95,0.7312,1963.8,1000000,2027-01-02T01:02:43Z
+15,GLM 4.7,z-ai/glm-4.7,Zhipu GLM,CN,1436,0.4,1.75,0.7375,1947.1,202752,2027-01-02T01:02:43Z
+16,GLM 4.6,z-ai/glm-4.6,Zhipu GLM,CN,1440,0.5,2.0,0.875,1645.7,202752,2027-01-02T01:02:43Z
+17,GLM 5,z-ai/glm-5,Zhipu GLM,CN,1446,0.6,1.92,0.93,1554.8,204800,2027-01-02T01:02:43Z
+18,Kimi K2.5,moonshotai/kimi-k2.5,Moonshot AI,CN,1444,0.6,3.0,1.2,1203.3,262144,2027-01-02T01:02:43Z
+19,Qwen3.5 397B A17B,qwen/qwen3.5-397b-a17b,Alibaba Qwen,CN,1437,0.5,3.6,1.275,1127.1,262144,2027-01-02T01:02:43Z
+20,GLM 5.2,z-ai/glm-5.2,Zhipu GLM,CN,1470,0.065,5.2,1.3488,1089.9,1048576,2027-01-02T01:02:43Z
+21,Kimi K2.6,moonshotai/kimi-k2.6,Moonshot AI,CN,1456,0.65,3.41,1.34,1086.6,262144,2027-01-02T01:02:43Z
+22,MiniMax M4,minimax/minimax-m4,MiniMax,CN,1440,0.8,3.1,1.375,1047.3,1048576,2027-01-02T01:02:43Z
+23,Gemini 4 Hydrogen (batch),google/gemini-4-hydrogen:batch,Google,US,1509,0.75,3.75,1.5,1006.0,1048576,2027-01-02T01:02:43Z
+24,Gemini Helium (batch),google/gemini-helium:batch,Google,US,1503,0.75,3.75,1.5,1002.0,1048576,2027-01-02T01:02:43Z
+25,Gemini 3.8 Flash (batch),google/gemini-3.8-flash:batch,Google,US,1502,0.75,3.75,1.5,1001.3,1048576,2027-01-02T01:02:43Z
+26,Gemini 3.7 Flash (batch),google/gemini-3.7-flash:batch,Google,US,1490,0.75,3.75,1.5,993.3,1048576,2027-01-02T01:02:43Z
+27,Gemini 3.6 Flash (batch),google/gemini-3.6-flash:batch,Google,US,1480,0.75,3.75,1.5,986.7,1048576,2027-01-02T01:02:43Z
+28,DeepSeek V4 Pro 0423,deepseek/deepseek-v4-pro,DeepSeek,CN,1452,1.3,2.6,1.625,893.5,1048576,2027-01-02T01:02:43Z
+29,Gemini 3.5 Flash (batch),google/gemini-3.5-flash:batch,Google,US,1483,0.75,4.5,1.6875,878.8,1048576,2027-01-02T01:02:43Z
+30,Kimi K3.1 Pro (batch),moonshotai/kimi-k3.1-pro:batch,Moonshot AI,CN,1457,0.372,5.583,1.6747,870.0,1048576,2027-01-02T01:02:43Z
+31,Qwen3.8 Max (0902) (batch),qwen/qwen3.8-max-0902:batch,Alibaba Qwen,CN,1487,1.15,3.45,1.725,862.0,262144,2027-01-02T01:02:43Z
+32,GPT-5.1 (batch),openai/gpt-5.1:batch,OpenAI,US,1443,0.625,5.0,1.7188,839.6,400000,2027-01-02T01:02:43Z
+33,GLM 5.1,z-ai/glm-5.1,Zhipu GLM,CN,1463,1.19,3.74,1.8275,800.5,204800,2027-01-02T01:02:43Z
+34,Muse Spark 1.3,meta/muse-spark-1.3,Meta,US,1493,1.25,4.25,2.0,746.5,1048576,2027-01-02T01:02:43Z
+35,Muse Spark 1.2,meta/muse-spark-1.2,Meta,US,1485,1.25,4.25,2.0,742.5,1048576,2027-01-02T01:02:43Z
+36,Muse Spark 1.1,meta/muse-spark-1.1,Meta,US,1479,1.25,4.25,2.0,739.5,1048576,2027-01-02T01:02:43Z
+37,Claude Sonnet 5.5 (batch),anthropic/claude-sonnet-5.5:batch,Anthropic,US,1469,1.0,5.0,2.0,734.5,1000000,2027-01-02T01:02:43Z
+38,DeepSeek V4 Pro 0813,deepseek/deepseek-v4-pro-0813,DeepSeek,CN,1452,1.32,3.96,1.98,733.3,1048576,2027-01-02T01:02:43Z
+39,Claude Sonnet 5.6 (batch),anthropic/claude-sonnet-5.6:batch,Anthropic,US,1459,1.0,5.0,2.0,729.5,1000000,2027-01-02T01:02:43Z
+40,GPT-6.1 Sol (batch),openai/gpt-6.1-sol:batch,OpenAI,US,1446,1.0,5.0,2.0,723.0,1050000,2027-01-02T01:02:43Z
+41,Claude Sonnet 5 (batch),anthropic/claude-sonnet-5:batch,Anthropic,US,1442,1.0,5.0,2.0,721.0,1000000,2027-01-02T01:02:43Z
+42,Inkling,thinkingmachines/inkling,Kuaishou Kling,CN,1443,1.2,5.0,2.15,671.2,1048576,2027-01-02T01:02:43Z
+43,Gemini 3.1 Pro Preview (batch),google/gemini-3.1-pro-preview:batch,Google,US,1480,1.0,6.0,2.25,657.8,1048576,2027-01-02T01:02:43Z
+44,GPT-5.6 Terra (batch),openai/gpt-5.6-terra:batch,OpenAI,US,1449,1.0,6.0,2.25,644.0,1050000,2027-01-02T01:02:43Z
+45,GPT-5.4 (batch),openai/gpt-5.4:batch,OpenAI,US,1469,1.25,7.5,2.8125,522.3,1050000,2027-01-02T01:02:43Z

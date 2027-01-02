@@ -1,7 +1,18 @@
 {
-  "verifiedDate": "2027-01-01",
-  "count": 38,
+  "verifiedDate": "2027-01-02",
+  "count": 39,
   "deals": [
+    {
+      "id": "river-pilot-free-tokens-jan2027",
+      "category": "zero_cost_ai",
+      "vendor": "River Pilot (Open-Source Harness) — Free Astra, Claude, Gemini, Kimi & DeepSeek Tokens",
+      "statusType": "urgent",
+      "claimType": "no_card",
+      "priceOrValue": "Free Frontier Token Grant (GPT-6.3 Astra, Claude, Gemini, Kimi K3.1 Pro & DeepSeek V4.1 Flash)",
+      "specsOrScope": "Open-source desktop multi-agent coding harness (riverai-org/river-pilot) · Announced Jan 1 23:44 UTC",
+      "officialUrl": "https://river.ai/pilot",
+      "verifiedDate": "2027-01-02"
+    },
     {
       "id": "perplexity-computer-free-models-jan2027",
       "category": "ai_student_cloud",
@@ -16,13 +27,13 @@
     {
       "id": "openai-codex-holiday-resets",
       "category": "ai_student_cloud",
-      "vendor": "OpenAI ChatGPT & Codex — Dec 25–28 Holiday Quota Resets",
+      "vendor": "OpenAI ChatGPT & Codex — New Year + Dec 25–28 Quota Resets",
       "statusType": "active",
       "claimType": "paid_deal",
-      "priceOrValue": "3 Consecutive Full Shared Token Pool Resets (Plus, Pro & Codex)",
-      "specsOrScope": "Dec 25, 26 & 28 UTC resets completed · Refreshed pool live until your next rolling weekly cycle (/status)",
+      "priceOrValue": "4 Consecutive Full Shared Token Pool Resets (Thru Jan 1 UTC)",
+      "specsOrScope": "Dec 25, 26, 28 & Jan 1 UTC resets completed · Codex Desktop Git-diff telemetry bug (#71902) patched",
       "officialUrl": "https://chatgpt.com/pricing/",
-      "verifiedDate": "2026-12-31"
+      "verifiedDate": "2027-01-02"
     },
     {
       "id": "subq-savant-1-5-launch-promo",
@@ -33,7 +44,7 @@
       "priceOrValue": "$0.05/$0.25 OpenRouter Live · $0.10/$0.50 SubQ Flat (Zero >300K Fee)",
       "specsOrScope": "Live on OpenRouter (subquadratic/subq-savant-1.5) & subq.ai · 4M context with zero long-context surcharge",
       "officialUrl": "https://subq.ai/pricing",
-      "verifiedDate": "2026-12-30"
+      "verifiedDate": "2027-01-02"
     },
     {
       "id": "google-vids-25-free-videos",
@@ -60,13 +71,13 @@
     {
       "id": "google-antigravity-holiday-reset",
       "category": "zero_cost_ai",
-      "vendor": "Google Antigravity — 2nd Year-End Gemini Quota Reset + Free Remote Agents",
+      "vendor": "Google Antigravity — 3rd (New Year!) Gemini Quota Reset + Free Remote Agents",
       "statusType": "urgent",
       "claimType": "no_card",
-      "priceOrValue": "2nd Bonus Gemini Quota Reset (Neon & Helium) + Free Remote Agents & Cloud Run",
-      "specsOrScope": "Dec 24 + Dec 28 UTC resets (@_mohansolo) · Weekly timer untouched · Free Remote Agents & Jules Dec 31 sunset migration",
+      "priceOrValue": "New Year Gemini Quota Reset (Jan 1/2 UTC) + Free Remote Agents & Cloud Run",
+      "specsOrScope": "Dec 24, Dec 28 & Jan 1/2 UTC resets (@_mohansolo) · Weekly timer untouched · 318 releases in 2026 & 1M+ Android installs",
       "officialUrl": "https://antigravity.google/",
-      "verifiedDate": "2026-12-31"
+      "verifiedDate": "2027-01-02"
     },
     {
       "id": "openai-skydive-holiday-promo",
@@ -75,9 +86,9 @@
       "statusType": "urgent",
       "claimType": "paid_deal",
       "priceOrValue": "Free 60 Min/Week Skydive Computer-Use (Separate from Codex Limits)",
-      "specsOrScope": "Auto-enabled on ChatGPT Plus (non-EEA/UK/CH) & ChatGPT Business Standard (global) · Mac/Win Desktop · Ends Jan 2, 2027 10am PT",
+      "specsOrScope": "Auto-enabled on ChatGPT Plus (non-EEA/UK/CH) & ChatGPT Business Standard (global) · Mac/Win Desktop · ENDS TODAY Jan 2 10am PT",
       "officialUrl": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
-      "verifiedDate": "2027-01-01"
+      "verifiedDate": "2027-01-02"
     },
     {
       "id": "claude-5-6-holiday-2x",
@@ -85,10 +96,10 @@
       "vendor": "Anthropic Claude 5.6 Holiday 2× Limits + Free Sonnet 5.6 Default",
       "statusType": "urgent",
       "claimType": "no_card",
-      "priceOrValue": "2× Paid Usage Limits (Dec 21–Jan 3) + Sonnet 5.6 FREE Default",
-      "specsOrScope": "Auto-applied on claude.ai Pro/Max/Ultra · Free users upgraded to Sonnet 5.6 ($0, No Card)",
+      "priceOrValue": "2× Paid Usage Limits (Ends Tomorrow Jan 3) + Sonnet 5.6 FREE Default",
+      "specsOrScope": "Auto-applied on claude.ai Pro/Max/Ultra · Ends Jan 3, 2027 4pm PT · Free users get Sonnet 5.6 ($0, No Card)",
       "officialUrl": "https://claude.com/pricing",
-      "verifiedDate": "2026-12-25"
+      "verifiedDate": "2027-01-02"
     },
     {
       "id": "clearpix-free-4k-compute",
@@ -121,7 +132,7 @@
       "priceOrValue": "$0 / 1M Input & Output (20 RPM · 50 RPD Free / 1,000 RPD Funded)",
       "specsOrScope": "14 :free endpoints + openrouter/free router (incl. intellect-4:free, nemotron-3.5-super-vl:free, gemma-4-31b-it:free, glm-5.3:free)",
       "officialUrl": "https://openrouter.ai/collections/free-models",
-      "verifiedDate": "2027-01-01"
+      "verifiedDate": "2027-01-02"
     },
     {
       "id": "prime-intellect-intellect-4-free",

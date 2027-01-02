@@ -1,7 +1,7 @@
 {
   "site": "AI Frontier DB",
   "canonical_url": "https://aifrontierdb.com",
-  "last_verified_utc": "2027-01-01T01:15:19Z",
+  "last_verified_utc": "2027-01-02T01:11:18Z",
   "supported_languages": [
     "en",
     "zh",
@@ -111,6 +111,26 @@
     }
   ],
   "breaking_dec_2026_models": [
+    {
+      "slug": "river-1-base",
+      "name": "River-1-Base (2.66T / 52.8B MoE Pretrained Base)",
+      "lab": "River AI",
+      "release_date": "2026-12-31",
+      "access": "Open Weights (River Open Model License on HF) + OpenRouter & Vercel AI Gateway",
+      "pricing": " open weights (5.32 TB BF16 + 437.1 GiB Engram RAM) · .50/.50 per 1M API (50% off thru Jan 8; / reg.)",
+      "benchmarks": "59.91% SWE-bench Verified Func (+15.52 pp vs 33T DSv4-Pro-Base), 82.18% MATH, 57.07% GPQA Diamond, 58.33% LongBench-v2 >256K, 57.3% GB300 MFU",
+      "url": "https://aifrontierdb.com/models/river-1-base/"
+    },
+    {
+      "slug": "qwen-image-3-5",
+      "name": "Alibaba Qwen-Image-3.5 (LMArena #4 Edit, Native RGBA)",
+      "lab": "Alibaba Qwen",
+      "release_date": "2026-12-30",
+      "access": "Closed Proprietary API (Alibaba Cloud Model Studio · 10-image 90d trial)",
+      "pricing": "Intl .008/in · .012/1K · .024/2K | CN ¥0.05/¥0.08/¥0.16",
+      "benchmarks": "LMArena Image-Edit #4 (Elo 1481 ±12), T2I #8 (Elo 1338 ±16), 100+ turn consistent edits, 10 ref images, native RGBA alpha",
+      "url": "https://aifrontierdb.com/models/qwen-image-3-5/"
+    },
     {
       "slug": "gpt-image-2-5-sunburst",
       "name": "OpenAI GPT-Image-2.5 & 2.6 Sunburst",
@@ -661,6 +681,13 @@
   ],
   "urgent_dec_2026_perks_and_vps": [
     {
+      "vendor": "River Pilot Free Astra, Claude, Gemini, Kimi & DeepSeek Tokens",
+      "offer": "Free frontier tokens for GPT-6.3 Astra, Claude, Gemini, Kimi K3.1 Pro & DeepSeek V4.1 Flash inside open-source River Pilot desktop app (plus River-1-Base 50% off thru Jan 8)",
+      "status": "New Jan 2 (No Card)",
+      "official_url": "https://river.ai/pilot",
+      "source_post": "https://x.com/river_ai_inc/status/2139145826601697314"
+    },
+    {
       "vendor": "Perplexity Computer Free DeepSeek V4.1 Flash & Amazon Ergo",
       "offer": "0-credit usage on DeepSeek V4.1 Flash 1214 (Pro/Max/Enterprise) & Amazon Ergo 1.0 (Pro/Max) via Mac/Win/CLI Custom orchestrator",
       "deadline": "2027-01-31",
@@ -668,9 +695,10 @@
     },
     {
       "vendor": "OpenAI ChatGPT & Codex Holiday Quota Resets",
-      "offer": "3 consecutive rolling holiday resets (Dec 25, 26 & 28 UTC) on Plus/Pro & Codex shared pools; verify via Settings > Usage or CLI /status",
-      "status": "Verified Dec 25-28",
-      "official_url": "https://chatgpt.com/pricing/"
+      "offer": "4 consecutive rolling holiday/New Year resets (Dec 25, 26, 28 & Jan 1 UTC) + Codex Desktop Git-diff telemetry fix (#71902)",
+      "status": "Verified Jan 1 UTC",
+      "official_url": "https://chatgpt.com/pricing/",
+      "source_post": "https://x.com/thsottiaux/status/2138805081932001443"
     },
     {
       "vendor": "Black Forest Labs FLUX 3.1 Video Fast & Quality",
@@ -700,15 +728,15 @@
       "source_post": "https://x.com/bot/status/2135511441415491678"
     },
     {
-      "vendor": "Google Antigravity Holiday Quota Reset",
-      "offer": "100% free surprise full Gemini quota reset ('holiday reset, on us', weekly refresh date unchanged)",
-      "status": "Active Dec 24-27",
+      "vendor": "Google Antigravity 3rd (New Year!) Gemini Quota Reset",
+      "offer": "New Year full Gemini quota reset (Jan 1/2 UTC, following Dec 24 & Dec 28 resets; weekly refresh timer unchanged) + free Remote Agents & Cloud Run",
+      "status": "Active Jan 2",
       "official_url": "https://antigravity.google/",
-      "source_post": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
+      "source_post": "https://x.com/_mohansolo/status/2139131737057951781"
     },
     {
       "vendor": "OpenAI ChatGPT Skydive Holiday Promo",
-      "offer": "Free 60 min/week Skydive computer-use on Mac/Win desktop for Plus (non-EEA/UK/CH) & Business Standard (separate from Codex limits)",
+      "offer": "FINAL HOURS TODAY Jan 2 (10:00 a.m. PT): Free 60 min/week Skydive computer-use on Mac/Win desktop for Plus & Business Standard",
       "deadline": "2027-01-02",
       "official_url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"
     },
@@ -756,7 +784,7 @@
     },
     {
       "vendor": "OpenRouter Free Models",
-      "offer": "14 live :free endpoints + openrouter/free router across 489 models (20 RPM / 50 RPD free; 1,000 RPD w/ $10+ credit, no card)",
+      "offer": "14 live :free endpoints + openrouter/free router across 490 models (20 RPM / 50 RPD free; 1,000 RPD w/ + credit, no card)",
       "status": "Active daily",
       "official_url": "https://openrouter.ai/collections/free-models",
       "source_post": "https://x.com/lwssfxhj/status/2132909482665705648"
@@ -840,6 +868,16 @@
       "vendor": "Hetzner Cloud CX23",
       "offer": "€5.49/mo (2 vCPU, 4GB, 20TB) — verified no fake Xmas promo codes",
       "official_url": "https://www.hetzner.com/cloud/"
+    }
+  ],
+  "official_api_pricing": [
+    {
+      "provider": "River AI (OpenRouter / Vercel)",
+      "model": "river/river-1-base (2.66T/52.8B, 50% off thru Jan 8)",
+      "input": 0.5,
+      "cached": 0.05,
+      "output": 2.5,
+      "source": "https://openrouter.ai/river/river-1-base"
     }
   ]
 }
